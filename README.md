@@ -164,9 +164,9 @@ Jalankan dari terminal lokal dengan mengisi environment variable sesi (atau seme
 | 4 | Desain Stitch + minimal 2 kali revisi | Selesai — **3 revisi tercatat** (`docs/revisi-desain.md`; screenshot UI perlu diambil manual) |
 | 5 | API Key Stitch (disamarkan) | Menunggu screenshot manual pengguna (jangan taruh di repo) |
 | 6 | MCP Stitch & ekspor ke `design/` | Selesai — **12 file HTML** diekspor di `design/` (`docs/bukti-stitch-mcp.json`) |
-| 7 | OpenCode (`v2.5.1`), Laravel 13 (`v13.49.0`), & Git | Selesai (menunggu push ke remote GitHub) |
-| 8 | Prompt frontend & halaman publik | Selesai dan sudah diuji secara lokal |
-| 9 | Prompt backend, migration, auth, RBAC, CRUD & feature test | Selesai dan sudah diuji |
-| 10 | Proyek Supabase & Data API nonaktif | Belum dikerjakan (perlu tindakan akun Supabase pengguna) |
-| 11 | Migrasi MySQL → PostgreSQL Supabase & Storage | Siap perintah (`migrate --seed` & `media:sync-storage`), menunggu kredensial Supabase |
-| 12 | Deploy ke Vercel & uji online | Konfigurasi siap (`api/index.php`, `vercel.json`), menunggu akun GitHub/Vercel pengguna |
+| 7 | OpenCode (`v2.5.1`), Laravel 13 (`v13.49.0`), & Git | Selesai — pushed ke [GitHub](https://github.com/roesnadila/pusat-kesehatan-kampus) |
+| 8 | Prompt frontend & halaman publik | Selesai dan sudah diuji (desktop 1366 px & mobile 360 px) |
+| 9 | Prompt backend, migration, auth, RBAC, CRUD & feature test | Selesai dan sudah diuji (`MySQL 8.0.30` & `php artisan test` 14/14 PASS) |
+| 10 | Proyek Supabase & Data API nonaktif | Selesai — `pusat-kesehatan-media` (`rgctbofxjxrtrixtcepv`), bukti `docs/screenshots/14-supabase-dashboard-data-api-off.png`, bucket publik dibuat |
+| 11 | Migrasi MySQL → PostgreSQL Supabase & Storage | Menunggu kredensial privat DB & S3 di `.env.production` lokal |
+| 12 | Deploy ke Vercel & uji online | Menunggu login Vercel & pengisian Environment Variables |
