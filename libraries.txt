@@ -1,0 +1,33 @@
+# Daftar Pustaka / Library — Portal Pusat Kesehatan Kampus (Project 32)
+
+## Backend (PHP & Composer)
+- PHP >= 8.3 (terverifikasi: PHP 8.3.35)
+- laravel/framework ^13.17 (terinstal: v13.49.0) — Web framework utama
+- laravel/tinker ^3.0 — REPL interaktif Artisan
+- league/flysystem-aws-s3-v3 ^3.35 — Adapter penyimpanan S3-compatible untuk Supabase Storage
+- aws/aws-sdk-php — SDK S3 pendukung Flysystem AWS S3
+- fakerphp/faker ^1.23 (dev) — Data dummy untuk factory & testing
+- phpunit/phpunit ^12.5 (dev) — Automated feature & unit testing
+- laravel/pint ^1.27 (dev) — Code style formatter PHP
+- laravel/pail ^1.2.5 (dev) — Log viewer lokal
+- nunomaduro/collision ^8.6 (dev) — Tampilan error CLI
+
+## Frontend (Node.js & npm)
+- Node.js v24.19.0 / npm 11.17.0
+- tailwindcss ^4.0.0 — Utility-first CSS framework
+- @tailwindcss/vite ^4.0.0 — Integrasi Tailwind CSS v4 dengan Vite
+- alpinejs — Interaktivitas ringan (menu mobile, slider hero, modal konfirmasi hapus, preview upload gambar)
+- vite ^8.0.0 — Frontend bundler
+- laravel-vite-plugin ^3.1 — Integrasi Vite dengan Laravel Blade
+
+## Tipografi & Desain
+- Plus Jakarta Sans (Google Fonts) — Tipografi utama portal & dashboard admin
+- Google Stitch + Stitch MCP — Pembuatan mockup UI & ekspor HTML referensi di folder `design/`
+
+## Database, Storage & Deployment
+- MySQL 8.0 / MariaDB (Lokal)
+- PostgreSQL via Supabase (Produksi — Data API dinonaktifkan)
+- Supabase Storage (S3-Compatible Object Storage untuk media gambar produksi)
+- Vercel (Hosting produksi serverless PHP via `vercel-php`)
+- Git & GitHub (Version control)
+- OpenCode v2.5.1 & Antigravity IDE (Alat bantu pengembangan sesuai ketentuan UAS)

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Artikel &amp; Edukasi Kesehatan - Pusat Kesehatan Kampus</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary": "#00507b",
+            "on-secondary": "#ffffff",
+            "primary": "#00507d",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-container": "#cae4ff",
+            "on-error-container": "#93000a",
+            "surface-container-low": "#f2f3ff",
+            "on-secondary-fixed-variant": "#005137",
+            "on-primary-fixed-variant": "#004b74",
+            "tertiary-fixed": "#cce5ff",
+            "on-primary-container": "#cbe4ff",
+            "on-primary-fixed": "#001d32",
+            "on-background": "#131b2e",
+            "secondary-container": "#82f5c1",
+            "surface": "#faf8ff",
+            "secondary": "#006c4a",
+            "outline-variant": "#c0c7d1",
+            "on-error": "#ffffff",
+            "secondary-fixed-dim": "#68dba9",
+            "surface-container-high": "#e2e7ff",
+            "primary-fixed": "#cde5ff",
+            "on-surface-variant": "#40474f",
+            "surface-container-highest": "#dae2fd",
+            "surface-container": "#eaedff",
+            "secondary-fixed": "#85f8c4",
+            "tertiary-fixed-dim": "#93ccff",
+            "background": "#faf8ff",
+            "on-tertiary-fixed-variant": "#004b73",
+            "inverse-surface": "#283044",
+            "inverse-primary": "#94ccff",
+            "primary-container": "#0369a1",
+            "error-container": "#ffdad6",
+            "on-surface": "#131b2e",
+            "error": "#ba1a1a",
+            "surface-dim": "#d2d9f4",
+            "surface-variant": "#dae2fd",
+            "on-tertiary": "#ffffff",
+            "surface-bright": "#faf8ff",
+            "primary-fixed-dim": "#94ccff",
+            "on-tertiary-fixed": "#001d31",
+            "on-secondary-fixed": "#002114",
+            "surface-tint": "#006399",
+            "on-secondary-container": "#00714e",
+            "on-primary": "#ffffff",
+            "tertiary-container": "#0069a0",
+            "inverse-on-surface": "#eef0ff",
+            "outline": "#707881"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {},
+          "fontFamily": {
+            "headline": [
+              "Plus Jakarta Sans"
+            ],
+            "display": [
+              "Plus Jakarta Sans"
+            ],
+            "body": [
+              "Plus Jakarta Sans"
+            ],
+            "label": [
+              "Plus Jakarta Sans"
+            ]
+          },
+          "fontSize": {}
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 shadow-sm dark:shadow-none bg-surface-container-lowest dark:bg-inverse-surface">
+<div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between h-20">
+<a class="flex items-center gap-3 group" href="#">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-2xl">local_hospital</span>
+</div>
+<span class="text-xl font-bold font-headline text-primary dark:text-inverse-primary tracking-tight">Pusat Kesehatan Kampus</span>
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Beranda</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Profil</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Layanan</a>
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary dark:border-inverse-primary pb-1 hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Artikel</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Fasilitas</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Kontak</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary-container text-on-primary font-semibold text-sm hover:bg-primary transition-all duration-200 active:scale-95 shadow-sm" href="#">
+<span class="material-symbols-outlined text-lg">admin_panel_settings</span>
+<span>Login Admin</span>
+</a>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Header Halaman -->
+<section class="relative overflow-hidden bg-gradient-to-br from-primary-fixed/40 via-surface-container-lowest to-secondary-fixed/30 py-14 lg:py-16">
+<div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-sm text-on-surface-variant mb-4">
+<a class="hover:text-primary transition-colors font-medium" href="#">Beranda</a>
+<span class="material-symbols-outlined text-base text-outline">chevron_right</span>
+<span class="text-primary font-semibold">Artikel Kesehatan</span>
+</nav>
+<div class="max-w-3xl">
+<h1 class="text-3xl lg:text-4xl font-extrabold font-headline text-on-surface tracking-tight mb-4">
+            Artikel &amp; Edukasi Kesehatan
+          </h1>
+<p class="text-base lg:text-lg text-on-surface-variant leading-relaxed">
+            Temukan informasi medis terpercaya, panduan gaya hidup sehat, serta edukasi kesehatan fisik dan mental yang disusun khusus oleh tim dokter dan tenaga medis untuk mahasiswa serta civitas akademika.
+          </p>
+</div>
+</div>
+</section>
+<!-- Baris Pencarian & Filter -->
+<section class="max-w-7xl mx-auto px-6 lg:px-8 -mt-4 mb-10 relative z-20">
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm border border-outline-variant/40 p-4 lg:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+<div class="relative w-full lg:w-96 flex-shrink-0">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-xl">search</span>
+<input class="w-full pl-11 pr-4 py-2.5 rounded-xl bg-surface text-on-surface placeholder-outline border border-outline-variant/60 focus:border-primary focus:ring-2 focus:ring-primary/20 text-sm transition-all outline-none" id="articleSearch" placeholder="Cari judul artikel atau topik kesehatan..." type="text"/>
+</div>
+<div class="flex items-center gap-2 flex-wrap" id="categoryFilters">
+<button class="filter-pill px-4 py-2 rounded-full text-sm font-semibold bg-primary-container text-on-primary shadow-sm transition-all duration-200 active:scale-95" data-category="Semua" type="button">
+            Semua
+          </button>
+<button class="filter-pill px-4 py-2 rounded-full text-sm font-medium bg-surface text-on-surface-variant hover:bg-primary-fixed/40 hover:text-primary transition-all duration-200 active:scale-95" data-category="Pencegahan" type="button">
+            Pencegahan
+          </button>
+<button class="filter-pill px-4 py-2 rounded-full text-sm font-medium bg-surface text-on-surface-variant hover:bg-primary-fixed/40 hover:text-primary transition-all duration-200 active:scale-95" data-category="Gizi &amp; Pola Hidup" type="button">
+            Gizi &amp; Pola Hidup
+          </button>
+<button class="filter-pill px-4 py-2 rounded-full text-sm font-medium bg-surface text-on-surface-variant hover:bg-primary-fixed/40 hover:text-primary transition-all duration-200 active:scale-95" data-category="Kesehatan Mental" type="button">
+            Kesehatan Mental
+          </button>
+<button class="filter-pill px-4 py-2 rounded-full text-sm font-medium bg-surface text-on-surface-variant hover:bg-primary-fixed/40 hover:text-primary transition-all duration-200 active:scale-95" data-category="P3K" type="button">
+            P3K
+          </button>
+<button class="filter-pill px-4 py-2 rounded-full text-sm font-medium bg-surface text-on-surface-variant hover:bg-primary-fixed/40 hover:text-primary transition-all duration-200 active:scale-95" data-category="Kesehatan Gigi" type="button">
+            Kesehatan Gigi
+          </button>
+</div>
+</div>
+</section>
+<!-- Artikel Unggulan (Horizontal 2 Kolom) -->
+<section class="max-w-7xl mx-auto px-6 lg:px-8 mb-14">
+<article class="bg-surface-container-lowest rounded-2xl border border-outline-variant/40 shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12 hover:shadow-md transition-shadow duration-300">
+<div class="lg:col-span-6 relative min-h-[280px] lg:min-h-[380px]">
+<img class="w-full h-full object-cover" data-alt="A bright, serene university campus counseling and wellness lounge where a smiling female Indonesian doctor in a crisp white coat is having a supportive conversation with a college student. Soft natural daylight streams through large windows, illuminating indoor plants and clean modern furniture. The color palette features calming medical blues, soft greens, and pristine whites, creating a warm, trustworthy, and professional light-mode healthcare aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjf62gVvkp5XzzZfnmdIXkU0oGlZaMtYQp2ojWwDKMGzwO2GjlPad0VAED3YtWXiQspcYYEOx15L5pjQ86-VOYk33mRU9Ku1cg3hUcA7ITUF1AoPp4PRt-qpqCQy1u2MhqYQSoYSx3PYnRr6Oe1E03JTWlpfS4lcRFr1Oky6EGYcAiy-gG3mQJHBSX_f5TsSyzUB6sNQCXQAopIRd_wshIJvV4XipLR99pPAX7QWvHZlv74QCIZSwN5XcpHnPSX14"/>
+<span class="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary text-xs font-bold shadow-sm">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+            Unggulan
+          </span>
+</div>
+<div class="lg:col-span-6 p-8 lg:p-10 flex flex-col justify-center">
+<div class="flex items-center gap-3 mb-4">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-xs font-bold">
+              Kesehatan Mental
+            </span>
+<span class="text-xs text-on-surface-variant font-medium">5 menit baca</span>
+</div>
+<h2 class="text-2xl lg:text-3xl font-extrabold font-headline text-on-surface leading-snug mb-4">
+            Mengelola Stres Akademik dan Menjaga Keseimbangan Mental di Masa Ujian
+          </h2>
+<p class="text-on-surface-variant text-sm lg:text-base leading-relaxed mb-6">
+            Tekanan tugas akhir dan jadwal ujian sering kali memicu kelelahan emosional pada mahasiswa. Pelajari teknik manajemen waktu, pola tidur yang sehat, serta kapan waktu yang tepat untuk berkonsultasi dengan layanan konseling kampus.
+          </p>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-5 border-t border-outline-variant/30">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-bold text-sm">
+                NL
+              </div>
+<div class="text-xs">
+<p class="font-semibold text-on-surface">14 Mei 2025 • dr. Nadia Larasati, M.Kes.</p>
+<p class="text-on-surface-variant">Tim Medis Pusat Kesehatan Kampus</p>
+</div>
+</div>
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-primary-container text-on-primary font-semibold text-sm hover:bg-primary transition-all duration-200 active:scale-95 shadow-sm" href="#">
+<span>Baca Artikel</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+</section>
+<!-- Grid 3 Kolom Artikel Terbaru (6 Kartu dalam 2 Baris) -->
+<section class="max-w-7xl mx-auto px-6 lg:px-8 mb-14">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-xl lg:text-2xl font-bold font-headline text-on-surface">Artikel Terbaru</h2>
+<span class="text-sm text-on-surface-variant font-medium" id="articleCount">Menampilkan 6 artikel</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7" id="articlesGrid">
+<!-- Kartu 1 -->
+<article class="article-card bg-surface-container-lowest rounded-2xl border border-outline-variant/40 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-all duration-300" data-category="Gizi &amp; Pola Hidup">
+<div class="aspect-[16/10] overflow-hidden bg-surface">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A vibrant, healthy balanced meal prep bowl on a clean white wooden table, featuring fresh green vegetables, grilled chicken, brown rice, and sliced avocado, accompanied by a glass of infused water. Bright, airy natural morning light creates a fresh, clean light-mode aesthetic with accents of medical blue and healthy green." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAESGglh15YY88ak_nsUVavejSa_X0kOz2HZntZCz_iOMp_7j77z5whUyaoQ7LDWn1CT1_s3q2S_RcC61Eno3TPQtv7J8H0vpR-etfnMRdGc9ONeIcBmIvmpkoAObVsh2_dT-kHEOO14AQ_wiU3gt9QL65ffWUUHvmJOrFIdH7gOrirji6ryQBx220PAqL7MnSPfHZbMc3nFsoAy65-oFX5DRGdSQV5wwT0ScIVtWc2TuJCqVJXvbzNf-Tzo41JPus"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between gap-2 mb-3">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-xs font-bold">
+                Gizi &amp; Pola Hidup
+              </span>
+<span class="text-xs text-on-surface-variant font-medium">12 Mei 2025</span>
+</div>
+<h3 class="text-lg font-bold font-headline text-on-surface leading-snug mb-2.5">
+              Panduan Sarapan Bergizi untuk Meningkatkan Fokus Kuliah Pagi
+            </h3>
+<p class="text-sm text-on-surface-variant line-clamp-2 mb-5 flex-1">
+              Melewatkan sarapan dapat menurunkan konsentrasi dan energi saat mengikuti perkuliahan. Simak kombinasi karbohidrat kompleks dan protein yang praktis untuk mahasiswa.
+            </p>
+<a class="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:text-primary-container transition-colors mt-auto" href="#">
+<span>Baca Selengkapnya</span>
+<span aria-hidden="true">→</span>
+</a>
+</div>
+</article>
+<!-- Kartu 2 -->
+<article class="article-card bg-surface-container-lowest rounded-2xl border border-outline-variant/40 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-all duration-300" data-category="Pencegahan">
+<div class="aspect-[16/10] overflow-hidden bg-surface">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A clean, modern campus clinic vaccination room where a friendly nurse in light blue scrubs prepares a vaccine vial beside a smiling university student. Soft, bright clinical lighting with crisp white surfaces and medical blue accents conveys safety, hygiene, and modern healthcare." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsh3yi2z6TRXpbm7yF6S5hvttNVePTnGbP2lWmfcjkZE7ATw1CbrPmTJt8SL1OUTNW10QHpi7L_5gRkn-euDi8EnXzt1h9BIr3EswZwS7QaAJcki7K_C-nmK9mHrOCOmWGKsJF10iL1htpnVntB9Gop34A3zg1e1eKC5-jwITbvzHDY__fV4cW8n9Z3hq_wxsg_iN6LLQ99XVwG3DaD58Pq8EcnSwOGDUdLTsaBbte5M3ZTjGmpX8-tqD72R1irDg"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between gap-2 mb-3">
+<span class="px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-xs font-bold">
+                Pencegahan
+              </span>
+<span class="text-xs text-on-surface-variant font-medium">10 Mei 2025</span>
+</div>
+<h3 class="text-lg font-bold font-headline text-on-surface leading-snug mb-2.5">
+              Pentingnya Vaksinasi Influenza Musiman bagi Civitas Akademika
+            </h3>
+<p class="text-sm text-on-surface-variant line-clamp-2 mb-5 flex-1">
+              Aktivitas padat di ruang kelas dan laboratorium meningkatkan risiko penularan flu. Ketahui jadwal layanan vaksinasi berkala di klinik kampus.
+            </p>
+<a class="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:text-primary-container transition-colors mt-auto" href="#">
+<span>Baca Selengkapnya</span>
+<span aria-hidden="true">→</span>
+</a>
+</div>
+</article>
+<!-- Kartu 3 -->
+<article class="article-card bg-surface-container-lowest rounded-2xl border border-outline-variant/40 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-all duration-300" data-category="P3K">
+<div class="aspect-[16/10] overflow-hidden bg-surface">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A neatly organized modern first aid kit open on a bright white surface, showing sterile bandages, antiseptic wipes, medical tape, and a digital thermometer. Clean, high-key studio lighting with subtle medical blue and emerald green accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAepLFxJSd9u-hSpPLKOu5mLiQJB0-ysuD8QJMbtI-2fWt0VbMvBKUqBeosf7bLo1HYzfRNm1_QWCFIwo8ckM2Od8mT-YqwOhvPDW9rqQImeR9YUrdOaQTl92gHnaS7d5P5pU7-pTajAiNKz0B-rqJk4gAIn0EbzGnwnt3F5und4x6Af_PUQEz4IxibLOeGDSyJwjMFcvqcyYTewkQZheFJ6F5Ozod3pmPpR7BfqSZw4UXDhVGerk2bTxe8lwQRjyA"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between gap-2 mb-3">
+<span class="px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-xs font-bold">
+                P3K
+              </span>
+<span class="text-xs text-on-surface-variant font-medium">08 Mei 2025</span>
+</div>
+<h3 class="text-lg font-bold font-headline text-on-surface leading-snug mb-2.5">
+              Langkah Cepat Pertolongan Pertama pada Cedera Olahraga di Kampus
+            </h3>
+<p class="text-sm text-on-surface-variant line-clamp-2 mb-5 flex-1">
+              Penerapan metode RICE (Rest, Ice, Compression, Elevation) sangat efektif untuk menangani keseleo ringan saat kegiatan UKM olahraga sebelum dibawa ke klinik.
+            </p>
+<a class="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:text-primary-container transition-colors mt-auto" href="#">
+<span>Baca Selengkapnya</span>
+<span aria-hidden="true">→</span>
+</a>
+</div>
+</article>
+<!-- Kartu 4 -->
+<article class="article-card bg-surface-container-lowest rounded-2xl border border-outline-variant/40 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-all duration-300" data-category="Kesehatan Gigi">
+<div class="aspect-[16/10] overflow-hidden bg-surface">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A bright, modern dental clinic room with a clean white dental chair, overhead examination lamp, and a smiling female dentist holding a dental model. Crisp, welcoming light-mode atmosphere with medical blue and mint green color tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVTAVArfFLIA76jF03uXtgjOOqeRZQqgj79B_LzwxDdG6DwI4n3Y_ivjyyziB-rH99XALQItExgSn_8GjPOjiD2xFLCuNQg-wB0IPf6ysi-YT-h8CcDt8QP_A9SRCTAGtuzUTizxGALQ2agTd6Cv6RUfeZNkhxzKXtNzH4y6EvqNjBT4Ou8H5ygIy3-SUWy_lWLy6CjdNNLdw-QBMA4ot6KpB7fVBxqBo5d9qRHFrQSugT_NzjkF5K6_IxncA-S_k"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between gap-2 mb-3">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-xs font-bold">
+                Kesehatan Gigi
+              </span>
+<span class="text-xs text-on-surface-variant font-medium">05 Mei 2025</span>
+</div>
+<h3 class="text-lg font-bold font-headline text-on-surface leading-snug mb-2.5">
+              Kapan Waktu Ideal Melakukan Scaling Gigi dan Pemeriksaan Rutin?
+            </h3>
+<p class="text-sm text-on-surface-variant line-clamp-2 mb-5 flex-1">
+              Karang gigi yang menumpuk dapat memicu radang gusi. Mahasiswa dapat memanfaatkan fasilitas poli gigi kampus setiap enam bulan sekali untuk pemeriksaan.
+            </p>
+<a class="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:text-primary-container transition-colors mt-auto" href="#">
+<span>Baca Selengkapnya</span>
+<span aria-hidden="true">→</span>
+</a>
+</div>
+</article>
+<!-- Kartu 5 -->
+<article class="article-card bg-surface-container-lowest rounded-2xl border border-outline-variant/40 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-all duration-300" data-category="Kesehatan Mental">
+<div class="aspect-[16/10] overflow-hidden bg-surface">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A peaceful university student resting comfortably in a sunlit, minimalist dormitory room with clean white bedding and a soft blue throw pillow, symbolizing healthy sleep hygiene. Warm morning sunlight and calm, airy light-mode aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb8FJtDLDbBY9D-yq5snfOL3nyS640WlqyRHpZ5FrNFpE36V-qbdR0DRiymIVbYWSXcQ2w907PoX3gKUHExvWFDyH0ILxbRD_knCWQ-IgNQ5NKQA56ORCmLUaXfKQn6nhml-iOXwjkaHTu47dQ-YLUj2WzfGtqcvQshM_tflvIbS-3116AfJFPtdS_2e2tsrju0xBd6ixCay5PT-RlngYUwwrwGZHSh-3MvOkxbo9Eb0m6PJS4hjtvZV9Am0rDlS0"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between gap-2 mb-3">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-xs font-bold">
+                Kesehatan Mental
+              </span>
+<span class="text-xs text-on-surface-variant font-medium">02 Mei 2025</span>
+</div>
+<h3 class="text-lg font-bold font-headline text-on-surface leading-snug mb-2.5">
+              Mengenal Sleep Hygiene: Cara Memperbaiki Kualitas Tidur Mahasiswa
+            </h3>
+<p class="text-sm text-on-surface-variant line-clamp-2 mb-5 flex-1">
+              Kebiasaan begadang mengerjakan tugas sering mengganggu ritme sirkadian. Terapkan rutinitas tidur yang konsisten dan batasi paparan layar sebelum tidur.
+            </p>
+<a class="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:text-primary-container transition-colors mt-auto" href="#">
+<span>Baca Selengkapnya</span>
+<span aria-hidden="true">→</span>
+</a>
+</div>
+</article>
+<!-- Kartu 6 -->
+<article class="article-card bg-surface-container-lowest rounded-2xl border border-outline-variant/40 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-all duration-300" data-category="Pencegahan">
+<div class="aspect-[16/10] overflow-hidden bg-surface">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A university student sitting ergonomically at a bright, clean study desk with a laptop raised on a stand, proper posture, and natural daylight coming from the side. Minimalist modern workspace with soft blue and white tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkv2f-zBum4dVIyAoJieA52-DVnkFO5JkNcGur-m7CHaHII-iX6_x5T0nrTtmKL_o4X3tdwxZD2XPGcz0HCJmb674JkTWjSbtzc_JxbP3NtjsHc57uYHO4GvBWUUw19nRWt7-7hiM3nkS16dkT9rVytQaxmJYwKKOh40PAHZ-BI2V0MNJ7rC5fVsC-Aq-AuS8uqqif1balmPulPmEyb_ZxWoUDEIpDJisc5spFUxoXcnReQLfimvn1vp3hGFn0tjg"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between gap-2 mb-3">
+<span class="px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-xs font-bold">
+                Pencegahan
+              </span>
+<span class="text-xs text-on-surface-variant font-medium">29 April 2025</span>
+</div>
+<h3 class="text-lg font-bold font-headline text-on-surface leading-snug mb-2.5">
+              Mencegah Nyeri Punggung dan Leher Akibat Duduk Terlalu Lama
+            </h3>
+<p class="text-sm text-on-surface-variant line-clamp-2 mb-5 flex-1">
+              Postur duduk yang kurang tepat saat menyusun skripsi dapat memicu ketegangan otot. Lakukan peregangan ringan setiap 45 menit untuk menjaga kesehatan tulang belakang.
+            </p>
+<a class="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:text-primary-container transition-colors mt-auto" href="#">
+<span>Baca Selengkapnya</span>
+<span aria-hidden="true">→</span>
+</a>
+</div>
+</article>
+</div>
+</section>
+<!-- Paginasi -->
+<section class="max-w-7xl mx-auto px-6 lg:px-8 mb-16 flex justify-center">
+<nav aria-label="Paginasi Artikel" class="inline-flex items-center gap-2 bg-surface-container-lowest p-2 rounded-2xl border border-outline-variant/40 shadow-sm">
+<button aria-label="Halaman Sebelumnya" class="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl text-sm font-medium text-on-surface-variant hover:bg-surface hover:text-primary transition-colors disabled:opacity-50" type="button">
+<span class="material-symbols-outlined text-lg">chevron_left</span>
+<span class="hidden sm:inline">Sebelumnya</span>
+</button>
+<button aria-current="page" class="w-10 h-10 rounded-xl text-sm font-bold bg-primary-container text-on-primary shadow-sm transition-all" type="button">
+          1
+        </button>
+<button class="w-10 h-10 rounded-xl text-sm font-semibold text-on-surface-variant hover:bg-surface hover:text-primary transition-all" type="button">
+          2
+        </button>
+<button class="w-10 h-10 rounded-xl text-sm font-semibold text-on-surface-variant hover:bg-surface hover:text-primary transition-all" type="button">
+          3
+        </button>
+<button aria-label="Halaman Berikutnya" class="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl text-sm font-medium text-on-surface-variant hover:bg-surface hover:text-primary transition-colors" type="button">
+<span class="hidden sm:inline">Berikutnya</span>
+<span class="material-symbols-outlined text-lg">chevron_right</span>
+</button>
+</nav>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-primary dark:bg-inverse-surface">
+<div class="max-w-7xl mx-auto px-6 lg:px-8 py-12 flex flex-col md:flex-row justify-between gap-8">
+<div class="max-w-sm">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-9 h-9 rounded-xl bg-on-primary/15 text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">local_hospital</span>
+</div>
+<span class="text-xl font-bold font-headline text-on-primary dark:text-inverse-on-surface">Pusat Kesehatan Kampus</span>
+</div>
+<p class="text-sm text-on-primary-container leading-relaxed mb-4">
+          Layanan kesehatan terpadu bagi mahasiswa, dosen, dan seluruh civitas akademika untuk mendukung lingkungan belajar yang sehat dan produktif.
+        </p>
+<p class="text-xs text-on-primary-container/80">
+          © 2025 Portal Pusat Kesehatan Kampus. Hak Cipta Dilindungi.
+        </p>
+</div>
+<div class="flex flex-wrap items-start gap-6 md:gap-8">
+<a class="text-sm text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Beranda</a>
+<a class="text-sm text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Profil</a>
+<a class="text-sm text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Layanan</a>
+<a class="text-sm text-on-primary dark:text-inverse-primary font-bold hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Artikel</a>
+<a class="text-sm text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Fasilitas</a>
+<a class="text-sm text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Kontak</a>
+</div>
+</div>
+</footer>
+<script>
+    (function () {
+      const filterPills = document.querySelectorAll('.filter-pill');
+      const searchInput = document.getElementById('articleSearch');
+      const articleCards = document.querySelectorAll('.article-card');
+      const articleCount = document.getElementById('articleCount');
+      let activeCategory = 'Semua';
+
+      function filterArticles() {
+        const query = searchInput.value.trim().toLowerCase();
+        let visibleCount = 0;
+
+        articleCards.forEach((card) => {
+          const category = card.getAttribute('data-category');
+          const title = card.querySelector('h3').textContent.toLowerCase();
+          const summary = card.querySelector('p').textContent.toLowerCase();
+
+          const matchesCategory = activeCategory === 'Semua' || category === activeCategory;
+          const matchesQuery = !query || title.includes(query) || summary.includes(query);
+
+          if (matchesCategory && matchesQuery) {
+            card.classList.remove('hidden');
+            visibleCount++;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        articleCount.textContent = `Menampilkan ${visibleCount} artikel`;
+      }
+
+      filterPills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          activeCategory = pill.getAttribute('data-category');
+
+          filterPills.forEach((p) => {
+            p.classList.remove('bg-primary-container', 'text-on-primary', 'font-semibold', 'shadow-sm');
+            p.classList.add('bg-surface', 'text-on-surface-variant', 'font-medium');
+          });
+
+          pill.classList.remove('bg-surface', 'text-on-surface-variant', 'font-medium');
+          pill.classList.add('bg-primary-container', 'text-on-primary', 'font-semibold', 'shadow-sm');
+
+          filterArticles();
+        });
+      });
+
+      searchInput.addEventListener('input', filterArticles);
+    })();
+  </script>
+</body></html>

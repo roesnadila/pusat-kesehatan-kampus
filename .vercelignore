@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.git
+.github
+/docs
+/design
+/tests
+/node_modules
+/database/database.sqlite
+/storage/logs/*
+/storage/framework/views/*
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+Soal UAS WEB 3C TI.docx
+*.log
+*.bak

@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jadwal &amp; Layanan Kesehatan - Pusat Kesehatan Kampus</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary": "#00507b",
+            "secondary-fixed": "#85f8c4",
+            "outline-variant": "#c0c7d1",
+            "on-primary-container": "#cbe4ff",
+            "surface-dim": "#d2d9f4",
+            "secondary-container": "#82f5c1",
+            "on-surface": "#131b2e",
+            "on-secondary-fixed-variant": "#005137",
+            "tertiary-fixed-dim": "#93ccff",
+            "on-primary-fixed": "#001d32",
+            "on-error": "#ffffff",
+            "on-tertiary-container": "#cae4ff",
+            "secondary": "#006c4a",
+            "on-primary": "#ffffff",
+            "error": "#ba1a1a",
+            "error-container": "#ffdad6",
+            "surface-bright": "#faf8ff",
+            "on-secondary-container": "#00714e",
+            "primary-fixed-dim": "#94ccff",
+            "inverse-on-surface": "#eef0ff",
+            "secondary-fixed-dim": "#68dba9",
+            "on-tertiary-fixed": "#001d31",
+            "surface-tint": "#006399",
+            "inverse-primary": "#94ccff",
+            "surface-container-low": "#f2f3ff",
+            "on-secondary-fixed": "#002114",
+            "primary-container": "#0369a1",
+            "surface-container-high": "#e2e7ff",
+            "inverse-surface": "#283044",
+            "on-tertiary": "#ffffff",
+            "on-tertiary-fixed-variant": "#004b73",
+            "surface-container-highest": "#dae2fd",
+            "tertiary-container": "#0069a0",
+            "on-background": "#131b2e",
+            "tertiary-fixed": "#cce5ff",
+            "on-primary-fixed-variant": "#004b74",
+            "outline": "#707881",
+            "surface-variant": "#dae2fd",
+            "on-surface-variant": "#40474f",
+            "surface-container-lowest": "#ffffff",
+            "surface-container": "#eaedff",
+            "on-error-container": "#93000a",
+            "surface": "#faf8ff",
+            "primary": "#00507d",
+            "primary-fixed": "#cde5ff",
+            "on-secondary": "#ffffff",
+            "background": "#faf8ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {},
+          "fontFamily": {
+            "headline": [
+              "Plus Jakarta Sans"
+            ],
+            "display": [
+              "Plus Jakarta Sans"
+            ],
+            "body": [
+              "Plus Jakarta Sans"
+            ],
+            "label": [
+              "Plus Jakarta Sans"
+            ]
+          },
+          "fontSize": {}
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      vertical-align: middle;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface font-body antialiased overflow-x-hidden">
+<div class="w-full max-w-[360px] mx-auto min-h-screen flex flex-col bg-surface-container-lowest shadow-sm">
+<header class="sticky top-0 w-full z-50 bg-surface-container-lowest shadow-sm">
+<div class="px-4 h-14 flex items-center justify-between">
+<a class="flex items-center gap-2.5" href="#">
+<div class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-lg" data-icon="local_hospital" data-weight="fill" style="font-variation-settings: 'FILL' 1;">local_hospital</span>
+</div>
+<span class="text-base font-bold font-headline text-primary tracking-tight">Pusat Kesehatan</span>
+</a>
+<button aria-label="Buka menu navigasi" class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface hover:bg-surface-container-low active:scale-95 transition-all duration-200" id="menu-toggle" type="button">
+<span class="material-symbols-outlined text-2xl" data-icon="menu">menu</span>
+</button>
+</div>
+<nav class="hidden bg-surface-container-lowest px-4 pb-4 pt-2 shadow-md" id="mobile-drawer">
+<ul class="flex flex-col gap-1 text-sm">
+<li><a class="block px-3 py-2 rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-low hover:text-primary transition-colors" href="#">Beranda</a></li>
+<li><a class="block px-3 py-2 rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-low hover:text-primary transition-colors" href="#">Profil</a></li>
+<li><a class="block px-3 py-2 rounded-lg bg-primary-fixed/40 text-primary font-bold" href="#">Layanan</a></li>
+<li><a class="block px-3 py-2 rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-low hover:text-primary transition-colors" href="#">Artikel</a></li>
+<li><a class="block px-3 py-2 rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-low hover:text-primary transition-colors" href="#">Fasilitas</a></li>
+<li><a class="block px-3 py-2 rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-low hover:text-primary transition-colors" href="#">Kontak</a></li>
+</ul>
+<div class="mt-3 pt-3 border-t border-outline-variant/30">
+<a class="w-full inline-flex items-center justify-center px-4 py-2 rounded-lg bg-primary-container text-on-primary text-sm font-semibold active:scale-95 transition-all duration-200" href="#">Login Admin</a>
+</div>
+</nav>
+</header>
+<main class="flex-1 flex flex-col">
+<section class="bg-gradient-to-br from-primary-fixed/50 via-surface-container-lowest to-secondary-fixed/35 px-4 pt-4 pb-5">
+<nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-xs text-on-surface-variant mb-2">
+<a class="hover:text-primary transition-colors" href="#">Beranda</a>
+<span class="text-outline">/</span>
+<span class="text-primary font-semibold">Layanan Kesehatan</span>
+</nav>
+<h1 class="text-xl font-extrabold font-headline text-on-surface tracking-tight leading-snug mb-4">
+          Jadwal &amp; Layanan Kesehatan
+        </h1>
+<div class="grid grid-cols-3 gap-2">
+<div class="bg-surface-container-lowest/90 rounded-xl p-2.5 shadow-sm border border-outline-variant/30 flex flex-col items-center text-center">
+<span class="text-lg font-extrabold text-primary-container leading-none">8</span>
+<span class="text-[11px] font-medium text-on-surface-variant mt-1">Layanan</span>
+</div>
+<div class="bg-surface-container-lowest/90 rounded-xl p-2.5 shadow-sm border border-outline-variant/30 flex flex-col items-center text-center">
+<span class="text-lg font-extrabold text-secondary leading-none">7</span>
+<span class="text-[11px] font-medium text-on-surface-variant mt-1">Aktif</span>
+</div>
+<div class="bg-surface-container-lowest/90 rounded-xl p-2.5 shadow-sm border border-outline-variant/30 flex flex-col items-center text-center">
+<span class="text-lg font-extrabold text-tertiary leading-none">6</span>
+<span class="text-[11px] font-medium text-on-surface-variant mt-1 leading-tight">Tenaga Kesehatan</span>
+</div>
+</div>
+</section>
+<section class="px-4 py-4 bg-surface-container-lowest">
+<div class="bg-surface-container-low/60 rounded-xl p-3 border border-outline-variant/30 flex flex-col gap-3">
+<div class="relative">
+<span class="material-symbols-outlined text-on-surface-variant text-lg absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" data-icon="search">search</span>
+<input class="w-full pl-9 pr-3 py-2 text-xs bg-surface-container-lowest border border-outline-variant/50 rounded-lg text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-all" id="search-input" placeholder="Cari nama layanan atau dokter..." type="text"/>
+</div>
+<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" id="day-filters">
+<button class="filter-pill shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold bg-primary-container text-on-primary shadow-sm active:scale-95 transition-all" data-day="Semua" type="button">Semua</button>
+<button class="filter-pill shrink-0 px-3 py-1.5 rounded-full text-xs font-medium bg-surface-container-lowest text-on-surface-variant border border-outline-variant/40 hover:border-primary-container hover:text-primary active:scale-95 transition-all" data-day="Senin" type="button">Senin</button>
+<button class="filter-pill shrink-0 px-3 py-1.5 rounded-full text-xs font-medium bg-surface-container-lowest text-on-surface-variant border border-outline-variant/40 hover:border-primary-container hover:text-primary active:scale-95 transition-all" data-day="Selasa" type="button">Selasa</button>
+<button class="filter-pill shrink-0 px-3 py-1.5 rounded-full text-xs font-medium bg-surface-container-lowest text-on-surface-variant border border-outline-variant/40 hover:border-primary-container hover:text-primary active:scale-95 transition-all" data-day="Rabu" type="button">Rabu</button>
+<button class="filter-pill shrink-0 px-3 py-1.5 rounded-full text-xs font-medium bg-surface-container-lowest text-on-surface-variant border border-outline-variant/40 hover:border-primary-container hover:text-primary active:scale-95 transition-all" data-day="Kamis" type="button">Kamis</button>
+<button class="filter-pill shrink-0 px-3 py-1.5 rounded-full text-xs font-medium bg-surface-container-lowest text-on-surface-variant border border-outline-variant/40 hover:border-primary-container hover:text-primary active:scale-95 transition-all" data-day="Jumat" type="button">Jumat</button>
+<button class="filter-pill shrink-0 px-3 py-1.5 rounded-full text-xs font-medium bg-surface-container-lowest text-on-surface-variant border border-outline-variant/40 hover:border-primary-container hover:text-primary active:scale-95 transition-all" data-day="Sabtu" type="button">Sabtu</button>
+</div>
+</div>
+</section>
+<section class="px-4 pb-5 flex flex-col gap-3" id="services-list">
+<article class="service-card bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/40 shadow-sm flex flex-col gap-3" data-days="Senin Selasa Rabu Kamis Jumat">
+<div class="flex items-start justify-between gap-2">
+<h2 class="text-base font-bold font-headline text-on-surface leading-snug">Poli Umum</h2>
+<span class="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-secondary-fixed/50 text-on-secondary-fixed-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Aktif
+            </span>
+</div>
+<div class="flex flex-col gap-1.5 text-xs text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary-container" data-icon="person">person</span>
+<span class="font-medium text-on-surface">dr. Nadia Larasati, M.Kes.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary-container" data-icon="schedule">schedule</span>
+<span>Senin–Jumat, 08.00–16.00 WITA</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary-container" data-icon="location_on">location_on</span>
+<span>Ruang Poli 1 (Lantai 1) <span class="text-outline font-medium">• Ext. 101</span></span>
+</div>
+</div>
+<a class="w-full py-2 px-3 rounded-lg bg-primary-fixed/40 hover:bg-primary-container text-primary hover:text-on-primary text-xs font-bold text-center transition-colors duration-200 active:scale-95" href="#">
+            Lihat Detail Layanan
+          </a>
+</article>
+<article class="service-card bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/40 shadow-sm flex flex-col gap-3" data-days="Senin Selasa Rabu Kamis Jumat">
+<div class="flex items-start justify-between gap-2">
+<h2 class="text-base font-bold font-headline text-on-surface leading-snug">Poli Gigi &amp; Mulut</h2>
+<span class="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-secondary-fixed/50 text-on-secondary-fixed-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Aktif
+            </span>
+</div>
+<div class="flex flex-col gap-1.5 text-xs text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary-container" data-icon="person">person</span>
+<span class="font-medium text-on-surface">drg. Aditya Pratama</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary-container" data-icon="schedule">schedule</span>
+<span>Senin–Jumat, 09.00–15.00 WITA</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary-container" data-icon="location_on">location_on</span>
+<span>Ruang Poli Gigi (Lantai 1) <span class="text-outline font-medium">• Ext. 102</span></span>
+</div>
+</div>
+<a class="w-full py-2 px-3 rounded-lg bg-primary-fixed/40 hover:bg-primary-container text-primary hover:text-on-primary text-xs font-bold text-center transition-colors duration-200 active:scale-95" href="#">
+            Lihat Detail Layanan
+          </a>
+</article>
+<article class="service-card bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/40 shadow-sm flex flex-col gap-3" data-days="Senin Rabu Jumat">
+<div class="flex items-start justify-between gap-2">
+<h2 class="text-base font-bold font-headline text-on-surface leading-snug">Konseling Kesehatan Mental</h2>
+<span class="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-secondary-fixed/50 text-on-secondary-fixed-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Aktif
+            </span>
+</div>
+<div class="flex flex-col gap-1.5 text-xs text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary-container" data-icon="person">person</span>
+<span class="font-medium text-on-surface">Ratna Dewi, M.Psi., Psikolog</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary-container" data-icon="schedule">schedule</span>
+<span>Senin, Rabu, Jumat, 09.00–16.00 WITA</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary-container" data-icon="location_on">location_on</span>
+<span>Ruang Konseling (Lantai 2) <span class="text-outline font-medium">• Ext. 201</span></span>
+</div>
+</div>
+<a class="w-full py-2 px-3 rounded-lg bg-primary-fixed/40 hover:bg-primary-container text-primary hover:text-on-primary text-xs font-bold text-center transition-colors duration-200 active:scale-95" href="#">
+            Lihat Detail Layanan
+          </a>
+</article>
+<article class="service-card bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/40 shadow-sm flex flex-col gap-3" data-days="Selasa Kamis">
+<div class="flex items-start justify-between gap-2">
+<h2 class="text-base font-bold font-headline text-on-surface leading-snug">Vaksinasi Musiman</h2>
+<span class="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-error-container text-on-error-container">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+              Tidak Aktif
+            </span>
+</div>
+<div class="flex flex-col gap-1.5 text-xs text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary-container" data-icon="person">person</span>
+<span class="font-medium text-on-surface">dr. Rina Kusuma</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary-container" data-icon="schedule">schedule</span>
+<span>Selasa &amp; Kamis, 08.30–13.00 WITA</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-primary-container" data-icon="location_on">location_on</span>
+<span>Ruang Imunisasi (Lantai 1) <span class="text-outline font-medium">• Ext. 104</span></span>
+</div>
+</div>
+<a class="w-full py-2 px-3 rounded-lg bg-primary-fixed/40 hover:bg-primary-container text-primary hover:text-on-primary text-xs font-bold text-center transition-colors duration-200 active:scale-95" href="#">
+            Lihat Detail Layanan
+          </a>
+</article>
+<div class="hidden text-center py-6 px-4 bg-surface-container-low/50 rounded-xl border border-outline-variant/30" id="empty-state">
+<span class="material-symbols-outlined text-3xl text-outline mb-1" data-icon="search_off">search_off</span>
+<p class="text-xs font-semibold text-on-surface">Layanan tidak ditemukan</p>
+<p class="text-[11px] text-on-surface-variant mt-0.5">Coba kata kunci lain atau pilih hari "Semua".</p>
+</div>
+</section>
+<section class="px-4 pb-5 flex items-center justify-center gap-2">
+<button aria-label="Halaman sebelumnya" class="w-8 h-8 rounded-lg border border-outline-variant/50 flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-base" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-primary-container text-on-primary text-xs font-bold shadow-sm" type="button">1</button>
+<button class="w-8 h-8 rounded-lg border border-outline-variant/50 text-on-surface-variant text-xs font-medium hover:bg-surface-container-low transition-colors" type="button">2</button>
+<button aria-label="Halaman berikutnya" class="w-8 h-8 rounded-lg border border-outline-variant/50 flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-base" data-icon="chevron_right">chevron_right</span>
+</button>
+</section>
+<section class="px-4 pb-6">
+<div class="rounded-xl bg-gradient-to-r from-secondary-fixed/50 to-primary-fixed/50 border border-secondary/20 p-4 flex flex-col gap-3">
+<div class="flex items-start gap-2.5">
+<div class="w-9 h-9 rounded-lg bg-secondary text-on-secondary shrink-0 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-xl" data-icon="emergency">emergency</span>
+</div>
+<div>
+<h3 class="text-sm font-bold font-headline text-on-surface leading-snug">Butuh Penanganan Darurat P3K di Area Kampus?</h3>
+<p class="text-[11px] text-on-surface-variant mt-0.5">Tim medis siaga 24 jam untuk keadaan darurat di lingkungan kampus.</p>
+</div>
+</div>
+<a class="w-full py-2.5 px-4 rounded-lg bg-secondary hover:bg-on-secondary-container text-on-secondary text-xs font-bold flex items-center justify-center gap-2 shadow-sm active:scale-95 transition-all" href="tel:04115550199">
+<span class="material-symbols-outlined text-base" data-icon="call">call</span>
+<span>Hubungi (0411) 555-0199</span>
+</a>
+</div>
+</section>
+</main>
+<footer class="w-full bg-primary text-on-primary px-4 py-6">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl text-on-primary" data-icon="local_hospital" style="font-variation-settings: 'FILL' 1;">local_hospital</span>
+<span class="text-base font-bold font-headline text-on-primary">Pusat Kesehatan Kampus</span>
+</div>
+<p class="text-xs text-on-primary-container leading-relaxed">
+          Layanan kesehatan terpadu untuk mahasiswa, dosen, dan seluruh civitas akademika.
+        </p>
+<div class="pt-3 border-t border-on-primary/15 text-[11px] text-on-primary-container">
+          © 2025 Portal Pusat Kesehatan Kampus. Hak Cipta Dilindungi.
+        </div>
+</div>
+</footer>
+</div>
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    menuToggle.addEventListener('click', () => {
+      mobileDrawer.classList.toggle('hidden');
+    });
+
+    const searchInput = document.getElementById('search-input');
+    const filterPills = document.querySelectorAll('.filter-pill');
+    const serviceCards = document.querySelectorAll('.service-card');
+    const emptyState = document.getElementById('empty-state');
+
+    let activeDay = 'Semua';
+
+    function filterServices() {
+      const query = searchInput.value.toLowerCase().trim();
+      let visibleCount = 0;
+
+      serviceCards.forEach(card => {
+        const text = card.textContent.toLowerCase();
+        const days = card.getAttribute('data-days') || '';
+        const matchesSearch = text.includes(query);
+        const matchesDay = activeDay === 'Semua' || days.includes(activeDay);
+
+        if (matchesSearch && matchesDay) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      if (visibleCount === 0) {
+        emptyState.classList.remove('hidden');
+      } else {
+        emptyState.classList.add('hidden');
+      }
+    }
+
+    searchInput.addEventListener('input', filterServices);
+
+    filterPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        activeDay = pill.getAttribute('data-day');
+
+        filterPills.forEach(p => {
+          p.classList.remove('bg-primary-container', 'text-on-primary', 'font-semibold', 'shadow-sm');
+          p.classList.add('bg-surface-container-lowest', 'text-on-surface-variant', 'font-medium', 'border', 'border-outline-variant/40');
+        });
+
+        pill.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant', 'font-medium', 'border', 'border-outline-variant/40');
+        pill.classList.add('bg-primary-container', 'text-on-primary', 'font-semibold', 'shadow-sm');
+
+        filterServices();
+      });
+    });
+  </script>
+</body></html>

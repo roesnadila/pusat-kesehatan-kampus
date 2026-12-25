@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jadwal &amp; Layanan Kesehatan - Pusat Kesehatan Kampus</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-container": "#0069a0",
+            "surface-container-highest": "#dae2fd",
+            "outline": "#707881",
+            "surface-container-lowest": "#ffffff",
+            "primary-fixed-dim": "#94ccff",
+            "on-secondary": "#ffffff",
+            "on-error": "#ffffff",
+            "surface-variant": "#dae2fd",
+            "inverse-surface": "#283044",
+            "tertiary-fixed-dim": "#93ccff",
+            "on-primary": "#ffffff",
+            "surface-dim": "#d2d9f4",
+            "tertiary-fixed": "#cce5ff",
+            "primary": "#00507d",
+            "on-error-container": "#93000a",
+            "background": "#faf8ff",
+            "outline-variant": "#c0c7d1",
+            "on-tertiary": "#ffffff",
+            "error": "#ba1a1a",
+            "secondary-fixed": "#85f8c4",
+            "on-tertiary-fixed-variant": "#004b73",
+            "secondary": "#006c4a",
+            "primary-fixed": "#cde5ff",
+            "on-primary-fixed-variant": "#004b74",
+            "on-surface": "#131b2e",
+            "primary-container": "#0369a1",
+            "on-tertiary-fixed": "#001d31",
+            "on-primary-fixed": "#001d32",
+            "secondary-fixed-dim": "#68dba9",
+            "on-background": "#131b2e",
+            "error-container": "#ffdad6",
+            "surface-container-low": "#f2f3ff",
+            "on-primary-container": "#cbe4ff",
+            "on-surface-variant": "#40474f",
+            "surface-container": "#eaedff",
+            "on-secondary-container": "#00714e",
+            "inverse-primary": "#94ccff",
+            "inverse-on-surface": "#eef0ff",
+            "surface": "#faf8ff",
+            "on-secondary-fixed-variant": "#005137",
+            "tertiary": "#00507b",
+            "surface-tint": "#006399",
+            "on-tertiary-container": "#cae4ff",
+            "surface-container-high": "#e2e7ff",
+            "secondary-container": "#82f5c1",
+            "surface-bright": "#faf8ff",
+            "on-secondary-fixed": "#002114"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {},
+          "fontFamily": {
+            "headline": [
+              "Plus Jakarta Sans"
+            ],
+            "display": [
+              "Plus Jakarta Sans"
+            ],
+            "body": [
+              "Plus Jakarta Sans"
+            ],
+            "label": [
+              "Plus Jakarta Sans"
+            ]
+          },
+          "fontSize": {}
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between h-20">
+<!-- Brand Logo -->
+<a class="flex items-center gap-3 group" href="#">
+<div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-2xl">local_hospital</span>
+</div>
+<span class="text-xl font-bold font-headline text-primary dark:text-inverse-primary tracking-tight">Pusat Kesehatan Kampus</span>
+</a>
+<!-- Desktop Navigation Links -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-sm" href="#">Beranda</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-sm" href="#">Profil</a>
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary dark:border-inverse-primary pb-1 text-sm" href="#">Layanan</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-sm" href="#">Artikel</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-sm" href="#">Fasilitas</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-sm" href="#">Kontak</a>
+</nav>
+<!-- Trailing Primary Action -->
+<div class="flex items-center gap-3">
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary-container text-on-primary font-semibold text-sm hover:bg-primary transition-all duration-200 active:scale-95 shadow-sm" href="#">
+<span class="material-symbols-outlined text-lg">login</span>
+<span>Login Admin</span>
+</a>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- 1. Page Header -->
+<section class="bg-gradient-to-br from-surface-container-low via-surface to-secondary-container/25 py-12 lg:py-16">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-sm text-on-surface-variant mb-4">
+<a class="hover:text-primary transition-colors font-medium" href="#">Beranda</a>
+<span class="material-symbols-outlined text-base text-outline">chevron_right</span>
+<span class="text-primary font-semibold">Layanan Kesehatan</span>
+</nav>
+<div class="max-w-3xl">
+<h1 class="text-3xl lg:text-4xl font-extrabold font-headline text-on-surface tracking-tight mb-4">
+            Jadwal &amp; Layanan Kesehatan
+          </h1>
+<p class="text-base lg:text-lg text-on-surface-variant leading-relaxed">
+            Informasi lengkap ketersediaan layanan medis, poliklinik, konseling, serta jadwal praktik dokter dan tenaga kesehatan profesional di lingkungan Pusat Kesehatan Kampus.
+          </p>
+</div>
+</div>
+</section>
+<!-- 2. Tiga Kartu Statistik Ringkas Horizontal -->
+<section class="max-w-7xl mx-auto px-6 lg:px-8 -mt-6 mb-10">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Stat 1 -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-sm border border-outline-variant/40 flex items-center gap-5">
+<div class="w-14 h-14 rounded-2xl bg-primary-fixed/60 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-3xl">medical_services</span>
+</div>
+<div>
+<p class="text-3xl font-extrabold font-headline text-on-surface">8</p>
+<p class="text-sm font-medium text-on-surface-variant mt-0.5">Total Jenis Layanan</p>
+</div>
+</div>
+<!-- Stat 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-sm border border-outline-variant/40 flex items-center gap-5">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/60 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-3xl">check_circle</span>
+</div>
+<div>
+<p class="text-3xl font-extrabold font-headline text-on-surface">7</p>
+<p class="text-sm font-medium text-on-surface-variant mt-0.5">Layanan Aktif</p>
+</div>
+</div>
+<!-- Stat 3 -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-sm border border-outline-variant/40 flex items-center gap-5">
+<div class="w-14 h-14 rounded-2xl bg-tertiary-fixed/70 text-tertiary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-3xl">stethoscope</span>
+</div>
+<div>
+<p class="text-3xl font-extrabold font-headline text-on-surface">6</p>
+<p class="text-sm font-medium text-on-surface-variant mt-0.5">Tenaga Kesehatan Bertugas</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Bar Pencarian & Filter -->
+<section class="max-w-7xl mx-auto px-6 lg:px-8 mb-8">
+<div class="bg-surface-container-lowest rounded-2xl p-5 lg:p-6 shadow-sm border border-outline-variant/40">
+<form class="flex flex-col lg:flex-row items-stretch lg:items-center gap-4" id="filterForm">
+<!-- Search Input -->
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-xl">search</span>
+<input class="w-full pl-11 pr-4 py-2.5 rounded-xl border border-outline-variant bg-surface-container-lowest text-on-surface placeholder:text-outline focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 text-sm transition-all" id="searchInput" placeholder="Cari nama layanan atau dokter..." type="text"/>
+</div>
+<!-- Dropdown Hari Pelayanan -->
+<div class="w-full lg:w-52">
+<select class="w-full px-4 py-2.5 rounded-xl border border-outline-variant bg-surface-container-lowest text-on-surface text-sm focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all" id="dayFilter">
+<option value="">Semua Hari</option>
+<option value="Senin">Senin</option>
+<option value="Selasa">Selasa</option>
+<option value="Rabu">Rabu</option>
+<option value="Kamis">Kamis</option>
+<option value="Jumat">Jumat</option>
+<option value="Sabtu">Sabtu</option>
+</select>
+</div>
+<!-- Dropdown Status -->
+<div class="w-full lg:w-44">
+<select class="w-full px-4 py-2.5 rounded-xl border border-outline-variant bg-surface-container-lowest text-on-surface text-sm focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all" id="statusFilter">
+<option value="">Semua</option>
+<option value="Aktif">Aktif</option>
+<option value="Tidak Aktif">Tidak Aktif</option>
+</select>
+</div>
+<!-- Tombol Filter & Link Reset -->
+<div class="flex items-center gap-4">
+<button class="px-6 py-2.5 rounded-xl bg-primary-container text-on-primary font-semibold text-sm hover:bg-primary transition-all duration-200 active:scale-95 shadow-sm inline-flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined text-lg">filter_list</span>
+<span>Filter</span>
+</button>
+<button class="text-sm font-semibold text-primary-container hover:text-primary hover:underline transition-colors px-2 py-1" id="resetBtn" type="button">
+              Reset
+            </button>
+</div>
+</form><div class="mt-4 pt-4 border-t border-outline-variant/30 flex flex-wrap items-center gap-2" id="quickDayFilters"><button class="px-4 py-1.5 rounded-full text-xs font-semibold bg-[#0369A1] text-white shadow-sm transition-colors" type="button">Semua Hari</button><button class="px-4 py-1.5 rounded-full text-xs font-medium bg-surface-container-low/60 border border-outline-variant/50 text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button">Senin</button><button class="px-4 py-1.5 rounded-full text-xs font-medium bg-surface-container-low/60 border border-outline-variant/50 text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button">Selasa</button><button class="px-4 py-1.5 rounded-full text-xs font-medium bg-surface-container-low/60 border border-outline-variant/50 text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button">Rabu</button><button class="px-4 py-1.5 rounded-full text-xs font-medium bg-surface-container-low/60 border border-outline-variant/50 text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button">Kamis</button><button class="px-4 py-1.5 rounded-full text-xs font-medium bg-surface-container-low/60 border border-outline-variant/50 text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button">Jumat</button><button class="px-4 py-1.5 rounded-full text-xs font-medium bg-surface-container-low/60 border border-outline-variant/50 text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button">Sabtu</button></div>
+</div>
+</section>
+<!-- 4. Daftar Jadwal Layanan dalam Tabel Responsif -->
+<section class="max-w-7xl mx-auto px-6 lg:px-8 mb-14">
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm border border-outline-variant/40 overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-outline-variant/50 bg-[#F0F9FF]">
+<th class="py-4 px-6 text-xs font-bold uppercase tracking-wider text-[#0C4A6E]">Nama Layanan</th>
+<th class="py-4 px-6 text-xs font-bold uppercase tracking-wider text-[#0C4A6E]">Petugas / Dokter</th>
+<th class="py-4 px-6 text-xs font-bold uppercase tracking-wider text-[#0C4A6E]">Hari &amp; Jam Pelayanan</th>
+<th class="py-4 px-6 text-xs font-bold uppercase tracking-wider text-[#0C4A6E]">Lokasi Ruangan</th>
+<th class="py-4 px-6 text-xs font-bold uppercase tracking-wider text-[#0C4A6E]">Status</th>
+<th class="py-4 px-6 text-xs font-bold uppercase tracking-wider text-right text-[#0C4A6E]">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/40 text-sm" id="servicesTableBody">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors service-row" data-days="Senin Selasa Rabu Kamis Jumat" data-doctor="dr. Nadia Larasati, M.Kes." data-name="Poli Umum" data-status="Aktif">
+<td class="py-4 px-6">
+<div class="font-bold text-on-surface">Poli Umum</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Pemeriksaan kesehatan umum, konsultasi keluhan medis, dan pengobatan dasar.</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-semibold text-on-surface">dr. Nadia Larasati, M.Kes.</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Dokter Umum</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-medium text-on-surface">Senin – Jumat</div>
+<div class="text-xs text-on-surface-variant mt-0.5">08.00 – 16.00 WITA</div>
+</td>
+<td class="py-4 px-6 text-on-surface-variant"><div class="flex items-start gap-2"><span class="material-symbols-outlined text-[#0369A1] text-lg shrink-0 mt-0.5">location_on</span><div><div class="text-on-surface font-medium">Ruang Poli 1 (Lantai 1)</div><div class="text-xs text-outline mt-0.5">Ext. 101</div></div></div></td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-secondary-container/60 text-on-secondary-container">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+                    Aktif
+                  </span>
+</td>
+<td class="py-4 px-6 text-right">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-primary-container/40 text-primary-container hover:bg-primary-fixed/40 font-semibold text-xs transition-colors" onclick="openDetailModal('Poli Umum', 'dr. Nadia Larasati, M.Kes. — Dokter Umum', 'Senin – Jumat, 08.00 – 16.00 WITA', 'Ruang Poli 1 (Lantai 1)', 'Aktif', 'Melayani pemeriksaan kesehatan umum, diagnosis awal, resep obat dasar, serta rujukan medis lanjutan bagi mahasiswa dan civitas akademika.')" type="button">
+                    Detail
+                  </button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors service-row" data-days="Senin Selasa Rabu Kamis Jumat" data-doctor="drg. Aditya Pratama" data-name="Poli Gigi" data-status="Aktif">
+<td class="py-4 px-6">
+<div class="font-bold text-on-surface">Poli Gigi</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Pemeriksaan gigi, pembersihan karang gigi, dan perawatan kesehatan mulut.</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-semibold text-on-surface">drg. Aditya Pratama</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Dokter Gigi</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-medium text-on-surface">Senin – Jumat</div>
+<div class="text-xs text-on-surface-variant mt-0.5">09.00 – 15.00 WITA</div>
+</td>
+<td class="py-4 px-6 text-on-surface-variant"><div class="flex items-start gap-2"><span class="material-symbols-outlined text-[#0369A1] text-lg shrink-0 mt-0.5">location_on</span><div><div class="text-on-surface font-medium">Ruang Poli Gigi (Lantai 1)</div><div class="text-xs text-outline mt-0.5">Ext. 102</div></div></div></td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-secondary-container/60 text-on-secondary-container">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+                    Aktif
+                  </span>
+</td>
+<td class="py-4 px-6 text-right">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-primary-container/40 text-primary-container hover:bg-primary-fixed/40 font-semibold text-xs transition-colors" onclick="openDetailModal('Poli Gigi', 'drg. Aditya Pratama — Dokter Gigi', 'Senin – Jumat, 09.00 – 15.00 WITA', 'Ruang Poli Gigi (Lantai 1)', 'Aktif', 'Melayani pemeriksaan kesehatan gigi dan mulut, penambalan sederhana, pencabutan gigi tanpa komplikasi, serta edukasi kebersihan gigi.')" type="button">
+                    Detail
+                  </button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors service-row" data-days="Senin Rabu Jumat" data-doctor="Ratna Dewi, M.Psi., Psikolog" data-name="Konseling Kesehatan Mental" data-status="Aktif">
+<td class="py-4 px-6">
+<div class="font-bold text-on-surface">Konseling Kesehatan Mental</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Pendampingan psikologis, manajemen stres akademik, dan konseling pribadi.</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-semibold text-on-surface">Ratna Dewi, M.Psi., Psikolog</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Psikolog Klinis</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-medium text-on-surface">Senin, Rabu, Jumat</div>
+<div class="text-xs text-on-surface-variant mt-0.5">09.00 – 16.00 WITA</div>
+</td>
+<td class="py-4 px-6 text-on-surface-variant"><div class="flex items-start gap-2"><span class="material-symbols-outlined text-[#0369A1] text-lg shrink-0 mt-0.5">location_on</span><div><div class="text-on-surface font-medium">Ruang Konseling (Lantai 2)</div><div class="text-xs text-outline mt-0.5">Ext. 201</div></div></div></td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-secondary-container/60 text-on-secondary-container">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+                    Aktif
+                  </span>
+</td>
+<td class="py-4 px-6 text-right">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-primary-container/40 text-primary-container hover:bg-primary-fixed/40 font-semibold text-xs transition-colors" onclick="openDetailModal('Konseling Kesehatan Mental', 'Ratna Dewi, M.Psi., Psikolog — Psikolog Klinis', 'Senin, Rabu, Jumat, 09.00 – 16.00 WITA', 'Ruang Konseling (Lantai 2)', 'Aktif', 'Layanan konseling tatap muka yang bersifat rahasia untuk membantu mahasiswa mengatasi tekanan akademik, kecemasan, dan masalah emosional.')" type="button">
+                    Detail
+                  </button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors service-row" data-days="Senin Selasa Rabu Kamis Jumat Sabtu" data-doctor="Ns. Hendra Wijaya, S.Kep." data-name="P3K &amp; Gawat Darurat" data-status="Aktif">
+<td class="py-4 px-6">
+<div class="font-bold text-on-surface">P3K &amp; Gawat Darurat</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Penanganan cepat cedera ringan, luka, dan kondisi darurat medis di kampus.</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-semibold text-on-surface">Ns. Hendra Wijaya, S.Kep.</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Perawat Gawat Darurat</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-medium text-on-surface">Senin – Sabtu</div>
+<div class="text-xs text-on-surface-variant mt-0.5">07.30 – 17.00 WITA</div>
+</td>
+<td class="py-4 px-6 text-on-surface-variant"><div class="flex items-start gap-2"><span class="material-symbols-outlined text-[#0369A1] text-lg shrink-0 mt-0.5">location_on</span><div><div class="text-on-surface font-medium">Ruang IGD Kampus (Lantai 1)</div><div class="text-xs text-outline mt-0.5">Ext. 103</div></div></div></td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-secondary-container/60 text-on-secondary-container">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+                    Aktif
+                  </span>
+</td>
+<td class="py-4 px-6 text-right">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-primary-container/40 text-primary-container hover:bg-primary-fixed/40 font-semibold text-xs transition-colors" onclick="openDetailModal('P3K &amp; Gawat Darurat', 'Ns. Hendra Wijaya, S.Kep. — Perawat Gawat Darurat', 'Senin – Sabtu, 07.30 – 17.00 WITA', 'Ruang IGD Kampus (Lantai 1)', 'Aktif', 'Unit tanggap darurat medis kampus untuk penanganan pertama kecelakaan ringan, pingsan, sesak napas, serta stabilisasi sebelum rujukan ke rumah sakit.')" type="button">
+                    Detail
+                  </button>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors service-row" data-days="Senin Selasa Rabu Kamis Jumat" data-doctor="Siti Aminah, A.Md.AK" data-name="Pemeriksaan Laboratorium Sederhana" data-status="Aktif">
+<td class="py-4 px-6">
+<div class="font-bold text-on-surface">Pemeriksaan Laboratorium Sederhana</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Cek darah rutin, gula darah, kolesterol, asam urat, dan urinalisis dasar.</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-semibold text-on-surface">Siti Aminah, A.Md.AK</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Analis Kesehatan</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-medium text-on-surface">Senin – Jumat</div>
+<div class="text-xs text-on-surface-variant mt-0.5">08.00 – 14.00 WITA</div>
+</td>
+<td class="py-4 px-6 text-on-surface-variant"><div class="flex items-start gap-2"><span class="material-symbols-outlined text-[#0369A1] text-lg shrink-0 mt-0.5">location_on</span><div><div class="text-on-surface font-medium">Ruang Lab Klinis (Lantai 2)</div><div class="text-xs text-outline mt-0.5">Ext. 202</div></div></div></td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-secondary-container/60 text-on-secondary-container">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+                    Aktif
+                  </span>
+</td>
+<td class="py-4 px-6 text-right">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-primary-container/40 text-primary-container hover:bg-primary-fixed/40 font-semibold text-xs transition-colors" onclick="openDetailModal('Pemeriksaan Laboratorium Sederhana', 'Siti Aminah, A.Md.AK — Analis Kesehatan', 'Senin – Jumat, 08.00 – 14.00 WITA', 'Ruang Lab Klinis (Lantai 2)', 'Aktif', 'Menyediakan layanan pemeriksaan laboratorium cepat untuk mendukung diagnosis dokter poli umum dan skrining kesehatan berkala mahasiswa.')" type="button">
+                    Detail
+                  </button>
+</td>
+</tr>
+<!-- Row 6 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors service-row" data-days="Selasa Kamis" data-doctor="dr. Rina Kusuma" data-name="Layanan Vaksinasi &amp; Imunisasi" data-status="Aktif">
+<td class="py-4 px-6">
+<div class="font-bold text-on-surface">Layanan Vaksinasi &amp; Imunisasi</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Pemberian vaksinasi influenza, hepatitis B, dan imunisasi mahasiswa baru.</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-semibold text-on-surface">dr. Rina Kusuma</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Dokter Umum</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-medium text-on-surface">Selasa &amp; Kamis</div>
+<div class="text-xs text-on-surface-variant mt-0.5">08.30 – 13.00 WITA</div>
+</td>
+<td class="py-4 px-6 text-on-surface-variant"><div class="flex items-start gap-2"><span class="material-symbols-outlined text-[#0369A1] text-lg shrink-0 mt-0.5">location_on</span><div><div class="text-on-surface font-medium">Ruang Imunisasi (Lantai 1)</div><div class="text-xs text-outline mt-0.5">Ext. 104</div></div></div></td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-secondary-container/60 text-on-secondary-container">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+                    Aktif
+                  </span>
+</td>
+<td class="py-4 px-6 text-right">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-primary-container/40 text-primary-container hover:bg-primary-fixed/40 font-semibold text-xs transition-colors" onclick="openDetailModal('Layanan Vaksinasi &amp; Imunisasi', 'dr. Rina Kusuma — Dokter Umum', 'Selasa &amp; Kamis, 08.30 – 13.00 WITA', 'Ruang Imunisasi (Lantai 1)', 'Aktif', 'Program vaksinasi terjadwal untuk pencegahan penyakit menular di lingkungan kampus, khususnya bagi mahasiswa program studi kesehatan dan asrama.')" type="button">
+                    Detail
+                  </button>
+</td>
+</tr>
+<!-- Row 7 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors service-row" data-days="Rabu Jumat" data-doctor="Maya Sari, S.Gz." data-name="Konsultasi Gizi Mahasiswa" data-status="Aktif">
+<td class="py-4 px-6">
+<div class="font-bold text-on-surface">Konsultasi Gizi Mahasiswa</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Pengaturan pola makan sehat, diet seimbang, dan pemantauan status gizi.</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-semibold text-on-surface">Maya Sari, S.Gz.</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Ahli Gizi</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-medium text-on-surface">Rabu &amp; Jumat</div>
+<div class="text-xs text-on-surface-variant mt-0.5">10.00 – 15.00 WITA</div>
+</td>
+<td class="py-4 px-6 text-on-surface-variant"><div class="flex items-start gap-2"><span class="material-symbols-outlined text-[#0369A1] text-lg shrink-0 mt-0.5">location_on</span><div><div class="text-on-surface font-medium">Ruang Konsultasi Gizi (Lantai 2)</div><div class="text-xs text-outline mt-0.5">Ext. 203</div></div></div></td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-secondary-container/60 text-on-secondary-container">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+                    Aktif
+                  </span>
+</td>
+<td class="py-4 px-6 text-right">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-primary-container/40 text-primary-container hover:bg-primary-fixed/40 font-semibold text-xs transition-colors" onclick="openDetailModal('Konsultasi Gizi Mahasiswa', 'Maya Sari, S.Gz. — Ahli Gizi', 'Rabu &amp; Jumat, 10.00 – 15.00 WITA', 'Ruang Konsultasi Gizi (Lantai 2)', 'Aktif', 'Konsultasi penyusunan menu harian bergizi dengan anggaran mahasiswa, penanganan masalah berat badan, dan edukasi nutrisi olahraga.')" type="button">
+                    Detail
+                  </button>
+</td>
+</tr>
+<!-- Row 8 (Tidak Aktif) -->
+<tr class="hover:bg-surface-container-low/40 transition-colors service-row" data-days="Senin Selasa Rabu Kamis Jumat" data-doctor="dr. Nadia Larasati, M.Kes." data-name="Layanan Surat Keterangan Sehat" data-status="Tidak Aktif">
+<td class="py-4 px-6">
+<div class="font-bold text-on-surface">Layanan Surat Keterangan Sehat</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Penerbitan surat sehat untuk keperluan magang, KKN, dan beasiswa.</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-semibold text-on-surface">dr. Nadia Larasati, M.Kes.</div>
+<div class="text-xs text-on-surface-variant mt-0.5">Dokter Umum</div>
+</td>
+<td class="py-4 px-6">
+<div class="font-medium text-on-surface">Senin – Jumat</div>
+<div class="text-xs text-on-surface-variant mt-0.5">08.00 – 12.00 WITA</div>
+</td>
+<td class="py-4 px-6 text-on-surface-variant"><div class="flex items-start gap-2"><span class="material-symbols-outlined text-[#0369A1] text-lg shrink-0 mt-0.5">location_on</span><div><div class="text-on-surface font-medium">Loket Administrasi Medis (Lantai 1)</div><div class="text-xs text-outline mt-0.5">Ext. 105</div></div></div></td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#FEE2E2] text-[#B91C1C]"><span class="w-1.5 h-1.5 rounded-full bg-[#EF4444]"></span>Tidak Aktif</span>
+</td>
+<td class="py-4 px-6 text-right">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-primary-container/40 text-primary-container hover:bg-primary-fixed/40 font-semibold text-xs transition-colors" onclick="openDetailModal('Layanan Surat Keterangan Sehat', 'dr. Nadia Larasati, M.Kes. — Dokter Umum', 'Senin – Jumat, 08.00 – 12.00 WITA', 'Loket Administrasi Medis (Lantai 1)', 'Tidak Aktif', 'Layanan penerbitan surat keterangan sehat sementara sedang ditutup untuk pembaruan sistem administrasi dan akan dibuka kembali pekan depan.')" type="button">
+                    Detail
+                  </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Empty State (hidden by default) -->
+<div class="hidden py-12 px-6 text-center" id="emptyState">
+<span class="material-symbols-outlined text-4xl text-outline mb-2">search_off</span>
+<p class="text-base font-semibold text-on-surface">Tidak ada layanan yang sesuai</p>
+<p class="text-sm text-on-surface-variant mt-1">Coba ubah kata kunci pencarian atau filter yang Anda pilih.</p>
+</div>
+<!-- 5. Paginasi -->
+<div class="px-6 py-4 bg-surface-container-low/40 border-t border-outline-variant/40 flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="text-sm text-on-surface-variant" id="paginationInfo">
+            Menampilkan <span class="font-semibold text-on-surface">1–8</span> dari <span class="font-semibold text-on-surface">8</span> layanan
+          </p>
+<div class="flex items-center gap-1.5">
+<button class="w-9 h-9 rounded-lg border border-outline-variant/60 flex items-center justify-center text-outline cursor-not-allowed bg-surface-container-lowest" disabled="" type="button">
+<span class="material-symbols-outlined text-lg">chevron_left</span>
+</button>
+<button class="w-9 h-9 rounded-lg bg-primary-container text-on-primary font-bold text-sm flex items-center justify-center shadow-sm" type="button">
+              1
+            </button>
+<button class="w-9 h-9 rounded-lg border border-outline-variant/60 text-on-surface-variant hover:bg-surface-container-low font-medium text-sm flex items-center justify-center bg-surface-container-lowest transition-colors" type="button">
+              2
+            </button>
+<button class="w-9 h-9 rounded-lg border border-outline-variant/60 flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low bg-surface-container-lowest transition-colors" type="button">
+<span class="material-symbols-outlined text-lg">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Banner Info Kontak Darurat Medis Kampus -->
+<section class="max-w-7xl mx-auto px-6 lg:px-8 mb-16">
+<div class="rounded-2xl bg-gradient-to-r from-secondary-container/40 via-primary-fixed/40 to-secondary-container/30 border border-secondary/20 p-6 lg:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+<div class="flex items-start sm:items-center gap-5">
+<div class="w-14 h-14 rounded-2xl bg-secondary text-on-secondary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-3xl">emergency</span>
+</div>
+<div>
+<div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-secondary/15 text-secondary text-xs font-bold mb-2">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+              Siaga Darurat Medis Kampus
+            </div>
+<h2 class="text-xl lg:text-2xl font-bold font-headline text-on-surface">
+              Butuh Penanganan Darurat P3K di Area Kampus?
+            </h2>
+<p class="text-sm text-on-surface-variant mt-1">
+              Hubungi langsung Unit Gawat Darurat Pusat Kesehatan Kampus di nomor <span class="font-bold text-primary">(0411) 555-0199</span> untuk bantuan ambulans dan pertolongan pertama.
+            </p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-3 shrink-0">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-secondary text-on-secondary font-bold text-sm hover:bg-on-secondary-container transition-all duration-200 active:scale-95 shadow-sm" href="tel:04115550199">
+<span class="material-symbols-outlined text-lg">call</span>
+<span>Hubungi (0411) 555-0199</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Modal Detail Layanan -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-on-surface/50 backdrop-blur-xs p-4" id="detailModal">
+<div class="bg-surface-container-lowest rounded-2xl max-w-lg w-full p-6 shadow-xl border border-outline-variant/40">
+<div class="flex items-start justify-between gap-4 mb-4">
+<div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold mb-2" id="modalStatusBadge"></span>
+<h3 class="text-xl font-bold font-headline text-on-surface" id="modalTitle"></h3>
+</div>
+<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low flex items-center justify-center text-on-surface-variant transition-colors" onclick="closeDetailModal()" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="space-y-3 text-sm text-on-surface-variant mb-6">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-lg mt-0.5">person</span>
+<div>
+<span class="font-semibold text-on-surface block">Petugas / Dokter</span>
+<span id="modalDoctor"></span>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-lg mt-0.5">schedule</span>
+<div>
+<span class="font-semibold text-on-surface block">Jadwal Pelayanan</span>
+<span id="modalSchedule"></span>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-lg mt-0.5">location_on</span>
+<div>
+<span class="font-semibold text-on-surface block">Lokasi Ruangan</span>
+<span id="modalLocation"></span>
+</div>
+</div>
+<div class="pt-2 border-t border-outline-variant/40">
+<span class="font-semibold text-on-surface block mb-1">Deskripsi Layanan</span>
+<p class="leading-relaxed" id="modalDesc"></p>
+</div>
+</div>
+<div class="flex justify-end">
+<button class="px-5 py-2 rounded-xl bg-primary-container text-on-primary font-semibold text-sm hover:bg-primary transition-colors" onclick="closeDetailModal()" type="button">
+          Tutup
+        </button>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w-full bg-primary dark:bg-inverse-surface text-on-primary dark:text-inverse-on-surface">
+<div class="max-w-7xl mx-auto px-6 lg:px-8 py-12 flex flex-col md:flex-row justify-between gap-8">
+<div class="max-w-sm">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-9 h-9 rounded-xl bg-on-primary/15 flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-xl">local_hospital</span>
+</div>
+<span class="text-xl font-bold font-headline text-on-primary dark:text-inverse-on-surface">Pusat Kesehatan Kampus</span>
+</div>
+<p class="text-sm text-on-primary-container leading-relaxed">
+          Portal resmi layanan kesehatan mahasiswa dan civitas akademika. Memberikan pelayanan medis, konseling, dan edukasi kesehatan yang ramah serta profesional.
+        </p>
+</div>
+<div class="flex flex-col justify-between gap-6">
+<nav class="flex flex-wrap items-center gap-6 text-sm">
+<a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Beranda</a>
+<a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Profil</a>
+<a class="text-on-primary dark:text-inverse-primary font-bold hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Layanan</a>
+<a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Artikel</a>
+<a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Fasilitas</a>
+<a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Kontak</a>
+</nav>
+<p class="text-sm text-on-primary-container md:text-right">
+          © 2025 Portal Pusat Kesehatan Kampus. Hak Cipta Dilindungi.
+        </p>
+</div>
+</div>
+</footer>
+<script>
+    const filterForm = document.getElementById('filterForm');
+    const searchInput = document.getElementById('searchInput');
+    const dayFilter = document.getElementById('dayFilter');
+    const statusFilter = document.getElementById('statusFilter');
+    const resetBtn = document.getElementById('resetBtn');
+    const rows = document.querySelectorAll('.service-row');
+    const emptyState = document.getElementById('emptyState');
+    const paginationInfo = document.getElementById('paginationInfo');
+
+    function applyFilters() {
+      const query = searchInput.value.trim().toLowerCase();
+      const day = dayFilter.value;
+      const status = statusFilter.value;
+      let visibleCount = 0;
+
+      rows.forEach(row => {
+        const name = row.dataset.name.toLowerCase();
+        const doctor = row.dataset.doctor.toLowerCase();
+        const days = row.dataset.days;
+        const rowStatus = row.dataset.status;
+
+        const matchesQuery = !query || name.includes(query) || doctor.includes(query);
+        const matchesDay = !day || days.includes(day);
+        const matchesStatus = !status || rowStatus === status;
+
+        if (matchesQuery && matchesDay && matchesStatus) {
+          row.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          row.classList.add('hidden');
+        }
+      });
+
+      if (visibleCount === 0) {
+        emptyState.classList.remove('hidden');
+        paginationInfo.innerHTML = 'Menampilkan <span class="font-semibold text-on-surface">0</span> dari <span class="font-semibold text-on-surface">8</span> layanan';
+      } else {
+        emptyState.classList.add('hidden');
+        paginationInfo.innerHTML = `Menampilkan <span class="font-semibold text-on-surface">1–${visibleCount}</span> dari <span class="font-semibold text-on-surface">8</span> layanan`;
+      }
+    }
+
+    filterForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      applyFilters();
+    });
+
+    resetBtn.addEventListener('click', function() {
+      searchInput.value = '';
+      dayFilter.value = '';
+      statusFilter.value = '';
+      applyFilters();
+    });
+
+    function openDetailModal(title, doctor, schedule, location, status, desc) {
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalDoctor').textContent = doctor;
+      document.getElementById('modalSchedule').textContent = schedule;
+      document.getElementById('modalLocation').textContent = location;
+      document.getElementById('modalDesc').textContent = desc;
+
+      const badge = document.getElementById('modalStatusBadge');
+      if (status === 'Aktif') {
+        badge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold mb-2 bg-secondary-container/60 text-on-secondary-container';
+        badge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Aktif';
+      } else {
+        badge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold mb-2 bg-error-container text-on-error-container';
+        badge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-error"></span>Tidak Aktif';
+      }
+
+      const modal = document.getElementById('detailModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeDetailModal() {
+      const modal = document.getElementById('detailModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('detailModal').addEventListener('click', function(e) {
+      if (e.target === this) {
+        closeDetailModal();
+      }
+    });
+  </script>
+</body></html>

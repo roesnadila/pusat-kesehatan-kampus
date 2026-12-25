@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beranda - Pusat Kesehatan Kampus</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-bright": "#faf8ff",
+            "surface-variant": "#dae2fd",
+            "on-tertiary-fixed-variant": "#004b73",
+            "on-secondary": "#ffffff",
+            "inverse-surface": "#283044",
+            "surface-dim": "#d2d9f4",
+            "on-surface-variant": "#40474f",
+            "surface-container-highest": "#dae2fd",
+            "outline": "#707881",
+            "on-background": "#131b2e",
+            "secondary": "#006c4a",
+            "surface-container-high": "#e2e7ff",
+            "error-container": "#ffdad6",
+            "on-tertiary-fixed": "#001d31",
+            "tertiary-fixed-dim": "#93ccff",
+            "inverse-primary": "#94ccff",
+            "on-primary-fixed": "#001d32",
+            "primary-fixed": "#cde5ff",
+            "error": "#ba1a1a",
+            "on-primary-container": "#cbe4ff",
+            "on-tertiary": "#ffffff",
+            "on-secondary-fixed-variant": "#005137",
+            "on-secondary-container": "#00714e",
+            "outline-variant": "#c0c7d1",
+            "on-secondary-fixed": "#002114",
+            "background": "#faf8ff",
+            "tertiary-container": "#0069a0",
+            "surface-container-low": "#f2f3ff",
+            "tertiary": "#00507b",
+            "inverse-on-surface": "#eef0ff",
+            "tertiary-fixed": "#cce5ff",
+            "surface-tint": "#006399",
+            "on-error-container": "#93000a",
+            "primary-container": "#0369a1",
+            "on-primary": "#ffffff",
+            "surface-container-lowest": "#ffffff",
+            "surface-container": "#eaedff",
+            "primary": "#00507d",
+            "secondary-fixed-dim": "#68dba9",
+            "on-surface": "#131b2e",
+            "secondary-fixed": "#85f8c4",
+            "on-error": "#ffffff",
+            "surface": "#faf8ff",
+            "secondary-container": "#82f5c1",
+            "on-primary-fixed-variant": "#004b74",
+            "on-tertiary-container": "#cae4ff",
+            "primary-fixed-dim": "#94ccff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {},
+          "fontFamily": {
+            "headline": ["Plus Jakarta Sans"],
+            "display": ["Plus Jakarta Sans"],
+            "body": ["Plus Jakarta Sans"],
+            "label": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {}
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-low text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Mobile Viewport Container (360px) -->
+<div class="w-full max-w-[360px] mx-auto min-h-screen bg-surface-container-lowest shadow-lg overflow-x-hidden flex flex-col">
+<!-- 1. App Bar Mobile Ringkas -->
+<header class="sticky top-0 w-full z-50 bg-surface-container-lowest shadow-sm">
+<div class="px-4 py-3 flex items-center justify-between gap-2">
+<a class="flex items-center gap-2.5 min-w-0" href="#">
+<div class="w-9 h-9 rounded-xl bg-primary-fixed flex items-center justify-center shrink-0 relative">
+<span class="material-symbols-outlined text-primary text-[22px]" data-icon="medical_services" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface-container-lowest absolute -top-0.5 -right-0.5"></span>
+</div>
+<span class="text-sm font-bold font-headline text-primary tracking-tight leading-tight truncate">Pusat Kesehatan Kampus</span>
+</a>
+<button aria-label="Buka Menu" class="w-9 h-9 rounded-xl bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface transition-colors active:scale-95 shrink-0" id="menu-toggle" type="button">
+<span class="material-symbols-outlined text-[22px]" data-icon="menu">menu</span>
+</button>
+</div>
+<!-- Mobile Dropdown Menu -->
+<nav class="hidden bg-surface-container-lowest px-4 pb-4 pt-1 shadow-md" id="mobile-menu">
+<ul class="flex flex-col gap-1 text-sm">
+<li><a class="block px-3 py-2 rounded-lg bg-primary-fixed/50 text-primary font-bold" href="#">Beranda</a></li>
+<li><a class="block px-3 py-2 rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-low hover:text-primary transition-colors" href="#sambutan">Profil</a></li>
+<li><a class="block px-3 py-2 rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-low hover:text-primary transition-colors" href="#layanan">Layanan</a></li>
+<li><a class="block px-3 py-2 rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-low hover:text-primary transition-colors" href="#artikel">Artikel</a></li>
+<li><a class="block px-3 py-2 rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-low hover:text-primary transition-colors" href="#fasilitas">Fasilitas</a></li>
+<li><a class="block px-3 py-2 rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-low hover:text-primary transition-colors" href="#kontak">Kontak</a></li>
+<li class="pt-2">
+<a class="block w-full text-center px-4 py-2.5 rounded-xl bg-primary-container text-on-primary font-semibold text-sm active:scale-95 transition-transform" href="#">Login Admin</a>
+</li>
+</ul>
+</nav>
+</header>
+<main class="flex-1 flex flex-col gap-7 pb-8">
+<!-- 2. Hero Vertikal -->
+<section class="px-4 pt-5 flex flex-col gap-4">
+<div class="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container text-xs font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span>Buka Hari Ini • 08.00 – 16.00</span>
+</div>
+<h1 class="text-[24px] font-extrabold font-headline text-on-surface leading-[1.25] tracking-tight">
+          Layanan Kesehatan Kampus Terpercaya untuk Civitas Akademika
+        </h1>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+          Akses layanan medis, pemeriksaan gigi, konseling psikologis, dan penanganan darurat yang ramah bagi mahasiswa, dosen, dan staf.
+        </p>
+<div class="flex flex-col gap-2.5 pt-1">
+<a class="w-full py-3 px-4 rounded-xl bg-primary-container hover:bg-primary text-on-primary font-semibold text-sm text-center flex items-center justify-center gap-2 shadow-sm active:scale-95 transition-all" href="#jadwal">
+<span class="material-symbols-outlined text-[18px]" data-icon="calendar_month">calendar_month</span>
+<span>Lihat Jadwal Layanan</span>
+</a>
+<a class="w-full py-3 px-4 rounded-xl border-2 border-secondary text-secondary hover:bg-secondary-container/30 font-semibold text-sm text-center flex items-center justify-center gap-2 active:scale-95 transition-all" href="#artikel">
+<span class="material-symbols-outlined text-[18px]" data-icon="menu_book">menu_book</span>
+<span>Baca Artikel Kesehatan</span>
+</a>
+</div>
+<div class="mt-2 rounded-2xl overflow-hidden shadow-sm bg-surface-container-low">
+<img class="w-full aspect-[16/10] object-cover" data-alt="A bright, modern university campus health clinic reception and waiting area bathed in natural daylight. Clean white walls, soft medical blue accents, and lush indoor green plants create a welcoming, calm atmosphere. Friendly healthcare staff in neat uniforms assist a student at the counter. High-key editorial photography with crisp focus and clean light-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFaPQ9ECa5nM5LF_Xyt7vjyzv_FTZtvQoIsDqIrLhfdncTMFgHKrUaCvAcwhdQChhcrabI7NrEv3G_I41lpRBY83L65MHeg2RnPsKPbJf1dEjXf2w2bfs7VlkUcDEu-uv3uUCUpd6SdWMTlMTlbwBHtQ1Gi29d0u12Wpngw8v5Is1pPdiHf6LI2HKn3MB8QdZ5DTODlhXJl7kqXDKmSHbvjkFbTy7x0RFV_uW064xjyENjisoHOumkFj40QZxiAas"/>
+</div>
+</section>
+<!-- 3. Sambutan Kepala Pusat Kesehatan -->
+<section class="px-4" id="sambutan">
+<div class="bg-surface-container-low rounded-2xl p-5 flex flex-col items-center text-center gap-3.5">
+<img class="w-20 h-20 rounded-full object-cover ring-4 ring-surface-container-lowest shadow-sm" data-alt="A warm, professional portrait of an Indonesian female doctor in her late thirties wearing a crisp white medical coat over a neat medical blue blouse, with a stethoscope around her neck. She has a reassuring, friendly smile in a softly lit modern campus clinic office with clean white and soft blue tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjJOn_1H-AnoquVNpTfnQphPfo27rT2T2YJuA--qEoTPi0F8uYRlOiXyPaCIMNBknMeq-khdwwlwOQkCB1Xf-H3hItf6eXGRbZow_4EavM190e4-eiVCZqDvh3FL_X8pEt7AdsdppdhPynK00oA0VWacuDMnBuLWSYuI2afc1aE5tFeBnVOff0ztxUV6MWPIEUEVYG-JmdWoRZL6MaSZ4sCdAOXX1rmLMbzG1yBHbywoQ69jbWUxrXdTEgExnzNW8"/>
+<div class="flex flex-col gap-2">
+<span class="material-symbols-outlined text-primary/40 text-[28px] mx-auto" data-icon="format_quote">format_quote</span>
+<p class="text-sm text-on-surface leading-relaxed italic">
+              “Kesehatan fisik dan mental adalah fondasi prestasi akademik. Kami hadir mendampingi setiap langkah civitas akademika dengan pelayanan cepat, hangat, dan profesional.”
+            </p>
+</div>
+<div class="pt-1">
+<p class="text-sm font-bold text-on-surface">dr. Nadia Larasati, M.Kes.</p>
+<p class="text-xs font-medium text-primary">Kepala Pusat Kesehatan Kampus</p>
+</div>
+</div>
+</section>
+<!-- 4. Kartu Layanan Unggulan (Grid 2 Kolom Ringkas) -->
+<section class="px-4 flex flex-col gap-3.5" id="layanan">
+<div class="flex items-center justify-between">
+<h2 class="text-lg font-bold font-headline text-on-surface">Layanan Unggulan</h2>
+<span class="text-xs font-semibold text-primary">4 Poli Utama</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-4 flex flex-col gap-2.5 shadow-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]" data-icon="stethoscope">stethoscope</span>
+</div>
+<div>
+<h3 class="text-sm font-bold text-on-surface">Poli Umum</h3>
+<p class="text-xs text-on-surface-variant mt-0.5 leading-snug">Pemeriksaan dokter umum &amp; resep obat</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-4 flex flex-col gap-2.5 shadow-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]" data-icon="dentistry">dentistry</span>
+</div>
+<div>
+<h3 class="text-sm font-bold text-on-surface">Poli Gigi</h3>
+<p class="text-xs text-on-surface-variant mt-0.5 leading-snug">Perawatan &amp; konsultasi kesehatan gigi</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-4 flex flex-col gap-2.5 shadow-sm">
+<div class="w-10 h-10 rounded-xl bg-secondary-container/60 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]" data-icon="psychology">psychology</span>
+</div>
+<div>
+<h3 class="text-sm font-bold text-on-surface">Konseling</h3>
+<p class="text-xs text-on-surface-variant mt-0.5 leading-snug">Dukungan kesehatan mental mahasiswa</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-4 flex flex-col gap-2.5 shadow-sm">
+<div class="w-10 h-10 rounded-xl bg-secondary-container/60 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]" data-icon="emergency">emergency</span>
+</div>
+<div>
+<h3 class="text-sm font-bold text-on-surface">P3K</h3>
+<p class="text-xs text-on-surface-variant mt-0.5 leading-snug">Pertolongan pertama &amp; tindakan cepat</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Kartu Jadwal Layanan Terbaru Vertikal -->
+<section class="px-4 flex flex-col gap-3.5" id="jadwal">
+<div class="flex items-center justify-between">
+<h2 class="text-lg font-bold font-headline text-on-surface">Jadwal Layanan Hari Ini</h2>
+<a class="text-xs font-semibold text-primary hover:underline" href="#">Semua</a>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Jadwal 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-4 shadow-sm flex flex-col gap-2.5">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h3 class="text-sm font-bold text-on-surface">Poli Umum</h3>
+<p class="text-xs text-on-surface-variant font-medium">dr. Nadia Larasati, M.Kes.</p>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container text-[11px] font-bold shrink-0">Aktif</span>
+</div>
+<div class="flex flex-col gap-1 text-xs text-on-surface-variant pt-1 border-t border-outline-variant/30">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[15px] text-primary" data-icon="schedule">schedule</span>
+<span>Senin – Jumat • 08.00 – 15.00 WIB</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[15px] text-primary" data-icon="location_on">location_on</span>
+<span>Ruang Periksa 1, Gedung Klinik Lt. 1</span>
+</div>
+</div>
+</div>
+<!-- Jadwal 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-4 shadow-sm flex flex-col gap-2.5">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h3 class="text-sm font-bold text-on-surface">Poli Gigi</h3>
+<p class="text-xs text-on-surface-variant font-medium">drg. Rama Wijaya</p>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container text-[11px] font-bold shrink-0">Aktif</span>
+</div>
+<div class="flex flex-col gap-1 text-xs text-on-surface-variant pt-1 border-t border-outline-variant/30">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[15px] text-primary" data-icon="schedule">schedule</span>
+<span>Senin – Kamis • 09.00 – 14.00 WIB</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[15px] text-primary" data-icon="location_on">location_on</span>
+<span>Ruang Dental, Gedung Klinik Lt. 1</span>
+</div>
+</div>
+</div>
+<!-- Jadwal 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-4 shadow-sm flex flex-col gap-2.5">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h3 class="text-sm font-bold text-on-surface">Konseling Psikologis</h3>
+<p class="text-xs text-on-surface-variant font-medium">Siti Rahma, M.Psi., Psikolog</p>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container text-[11px] font-bold shrink-0">Aktif</span>
+</div>
+<div class="flex flex-col gap-1 text-xs text-on-surface-variant pt-1 border-t border-outline-variant/30">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[15px] text-primary" data-icon="schedule">schedule</span>
+<span>Senin – Jumat • 10.00 – 16.00 WIB</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[15px] text-primary" data-icon="location_on">location_on</span>
+<span>Ruang Konseling Tenang, Lt. 2</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Kartu Artikel Kesehatan Terbaru Vertikal -->
+<section class="px-4 flex flex-col gap-3.5" id="artikel">
+<div class="flex items-center justify-between">
+<h2 class="text-lg font-bold font-headline text-on-surface">Artikel Kesehatan</h2>
+<a class="text-xs font-semibold text-primary hover:underline" href="#">Lihat Semua</a>
+</div>
+<div class="flex flex-col gap-3.5">
+<!-- Artikel 1 -->
+<article class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl overflow-hidden shadow-sm">
+<img class="w-full aspect-[16/10] object-cover" data-alt="A bright, clean photograph of a university student studying calmly at a sunlit wooden desk with a glass of water and fresh fruits nearby, promoting healthy study habits and mental balance. Soft natural daylight, white and medical blue-green color harmony, modern editorial lifestyle photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcGusdI1tHJPvSiTYKOYcEpHBI0Fio9gNYlMRiaGd-wUMRsoDBDKNj3pFFqcpsSWyKLWQoii0GzJgbx9Hh4qfvMHjk63V9ZiwegcfoP0PUQ7uDOs6aBeA1ZmpxH17K8v8VhhFoxHnxKZPJEAfhlCZx_MlwuqAnutXNNj24kHKTPrnI1701n8FOR5JKlIDlxrzvq3DkXtVHiJTyVmgbI7LMdZSyQIWhcuTyyLGpwhDS3fwMhCcLG-osSvRUKEF72VE"/>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between gap-2 text-[11px]">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container/70 text-on-secondary-container font-semibold">Kesehatan Mental</span>
+<span class="text-on-surface-variant">12 Mei 2025</span>
+</div>
+<h3 class="text-sm font-bold text-on-surface leading-snug">
+                5 Cara Mengelola Stres Akademik Menjelang Ujian Akhir Semester
+              </h3>
+</div>
+</article>
+<!-- Artikel 2 -->
+<article class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl overflow-hidden shadow-sm">
+<img class="w-full aspect-[16/10] object-cover" data-alt="A clean, minimalist flat-lay photograph of nutritious balanced meal prep bowls, fresh green vegetables, and a reusable water bottle on a bright white table. Crisp daylight, refreshing green and medical blue accents, modern health and nutrition editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqXmowidZfTY5oJWaXYXtK7QEvKagk0xdWKw9dJ2DXolydXVaF_sVOE9SbTVJGiGeWchcWu1H1s9g6iRwOOiP5fnyFmKfIl78CWvrjYLHJyIaQ5LsjNCMnyNqWzL1YgKwIUGQaZwPvPt5_c84EUP7sxoPbyeKuXHrkCHap-pG8kIUYNnuLtJ0IOTTAkE56hKk6ZE87D9FQr92KCb66ADduPNXPh7rhSm9K9-kx347LcGxsZ-NSkAtrkxNuikmEQGI"/>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between gap-2 text-[11px]">
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-semibold">Gaya Hidup Sehat</span>
+<span class="text-on-surface-variant">08 Mei 2025</span>
+</div>
+<h3 class="text-sm font-bold text-on-surface leading-snug">
+                Panduan Pola Makan Seimbang untuk Mahasiswa dengan Jadwal Padat
+              </h3>
+</div>
+</article>
+</div>
+</section>
+<!-- 7. Kartu Fasilitas dan Pengumuman Ringkas -->
+<section class="px-4 flex flex-col gap-3.5" id="fasilitas">
+<h2 class="text-lg font-bold font-headline text-on-surface">Fasilitas &amp; Pengumuman</h2>
+<!-- Pengumuman -->
+<div class="bg-primary-fixed/40 border border-primary-fixed rounded-2xl p-4 flex items-start gap-3">
+<div class="w-9 h-9 rounded-xl bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]" data-icon="campaign">campaign</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-[11px] font-bold text-primary uppercase tracking-wide">Pengumuman</span>
+<h3 class="text-sm font-bold text-on-surface leading-snug">Pemeriksaan Kesehatan Gratis Mahasiswa Baru</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              Pendaftaran dibuka hingga 30 Mei 2025 di loket Pusat Kesehatan Kampus dengan membawa KTM aktif.
+            </p>
+</div>
+</div>
+<!-- Fasilitas Ringkas -->
+<div class="bg-surface-container-low rounded-2xl p-4 flex flex-col gap-3">
+<h3 class="text-sm font-bold text-on-surface">Fasilitas Tersedia</h3>
+<div class="flex flex-col gap-2.5 text-xs text-on-surface-variant">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-secondary" data-icon="local_pharmacy">local_pharmacy</span>
+<span>Ruang Farmasi &amp; Pengambilan Obat</span>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-secondary" data-icon="bed">bed</span>
+<span>Ruang Observasi &amp; Istirahat Pasien</span>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-secondary" data-icon="airport_shuttle">airport_shuttle</span>
+<span>Ambulans Siaga Darurat Kampus</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 8. Footer Biru Gelap Ringkas -->
+<footer class="bg-primary text-on-primary px-5 py-7 flex flex-col gap-5" id="kontak">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-on-primary/15 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary text-[18px]" data-icon="medical_services" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+</div>
+<span class="text-base font-bold font-headline">Pusat Kesehatan Kampus</span>
+</div>
+<div class="flex flex-col gap-2.5 text-xs text-on-primary-container">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[16px] shrink-0 mt-0.5" data-icon="location_on">location_on</span>
+<span>Gedung Klinik Terpadu Lt. 1, Jl. Pendidikan Raya No. 12, Kampus Utama</span>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[16px] shrink-0" data-icon="call">call</span>
+<span>Darurat 24 Jam: (021) 555-0199</span>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[16px] shrink-0" data-icon="mail">mail</span>
+<span>klinik@kampus.ac.id</span>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[16px] shrink-0" data-icon="schedule">schedule</span>
+<span>Senin – Jumat: 08.00 – 16.00 WIB</span>
+</div>
+</div>
+<div class="pt-4 border-t border-on-primary/15 text-[11px] text-on-primary-container/80 text-center">
+        © 2025 Portal Pusat Kesehatan Kampus. Hak Cipta Dilindungi.
+      </div>
+</footer>
+</div>
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body></html>

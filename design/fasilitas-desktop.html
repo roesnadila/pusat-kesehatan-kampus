@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fasilitas Kesehatan Kampus - Pusat Kesehatan Kampus</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-surface": "#283044",
+            "surface-container-high": "#e2e7ff",
+            "on-surface": "#131b2e",
+            "on-error": "#ffffff",
+            "inverse-primary": "#94ccff",
+            "on-primary-container": "#cbe4ff",
+            "on-error-container": "#93000a",
+            "secondary-fixed": "#85f8c4",
+            "inverse-on-surface": "#eef0ff",
+            "tertiary-container": "#0069a0",
+            "surface-container-lowest": "#ffffff",
+            "primary-fixed-dim": "#94ccff",
+            "on-secondary-fixed": "#002114",
+            "on-tertiary-container": "#cae4ff",
+            "surface-container-highest": "#dae2fd",
+            "primary-container": "#0369a1",
+            "on-primary-fixed": "#001d32",
+            "on-tertiary": "#ffffff",
+            "outline-variant": "#c0c7d1",
+            "on-secondary-container": "#00714e",
+            "on-background": "#131b2e",
+            "primary-fixed": "#cde5ff",
+            "on-surface-variant": "#40474f",
+            "on-secondary": "#ffffff",
+            "surface-bright": "#faf8ff",
+            "secondary": "#006c4a",
+            "secondary-fixed-dim": "#68dba9",
+            "surface-container-low": "#f2f3ff",
+            "surface-variant": "#dae2fd",
+            "on-primary-fixed-variant": "#004b74",
+            "error": "#ba1a1a",
+            "secondary-container": "#82f5c1",
+            "background": "#faf8ff",
+            "error-container": "#ffdad6",
+            "tertiary": "#00507b",
+            "on-tertiary-fixed-variant": "#004b73",
+            "on-tertiary-fixed": "#001d31",
+            "surface": "#faf8ff",
+            "outline": "#707881",
+            "primary": "#00507d",
+            "surface-dim": "#d2d9f4",
+            "tertiary-fixed-dim": "#93ccff",
+            "on-secondary-fixed-variant": "#005137",
+            "surface-container": "#eaedff",
+            "tertiary-fixed": "#cce5ff",
+            "surface-tint": "#006399",
+            "on-primary": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {},
+          "fontFamily": {
+            "headline": [
+              "Plus Jakarta Sans"
+            ],
+            "display": [
+              "Plus Jakarta Sans"
+            ],
+            "body": [
+              "Plus Jakarta Sans"
+            ],
+            "label": [
+              "Plus Jakarta Sans"
+            ]
+          },
+          "fontSize": {}
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between h-20">
+<!-- Brand Logo -->
+<a class="flex items-center gap-3 group" href="#">
+<div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center text-on-primary shadow-sm group-hover:bg-primary transition-colors duration-200">
+<span class="material-symbols-outlined text-2xl" data-icon="local_hospital" style="font-variation-settings: 'FILL' 1;">local_hospital</span>
+</div>
+<span class="text-xl font-bold font-headline text-primary dark:text-inverse-primary tracking-tight">Pusat Kesehatan Kampus</span>
+</a>
+<!-- Desktop Navigation -->
+<nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Beranda</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Profil</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Layanan</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Artikel</a>
+<a aria-current="page" class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary dark:border-inverse-primary pb-1 hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Fasilitas</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Kontak</a>
+</nav>
+<!-- Trailing Primary Action & Mobile Menu Button -->
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary-container text-on-primary font-semibold text-sm hover:bg-primary transition-all duration-200 active:scale-95 shadow-sm" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="login">login</span>
+<span>Login Admin</span>
+</a>
+<button aria-label="Buka menu navigasi" class="md:hidden p-2 rounded-xl text-on-surface-variant hover:bg-surface-container-low transition-colors" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined text-2xl" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden md:hidden bg-surface-container-lowest px-6 pb-6 pt-2 space-y-3 shadow-md" id="mobile-menu">
+<a class="block py-2 text-on-surface-variant font-medium hover:text-primary" href="#">Beranda</a>
+<a class="block py-2 text-on-surface-variant font-medium hover:text-primary" href="#">Profil</a>
+<a class="block py-2 text-on-surface-variant font-medium hover:text-primary" href="#">Layanan</a>
+<a class="block py-2 text-on-surface-variant font-medium hover:text-primary" href="#">Artikel</a>
+<a class="block py-2 text-primary font-bold" href="#">Fasilitas</a>
+<a class="block py-2 text-on-surface-variant font-medium hover:text-primary" href="#">Kontak</a>
+<div class="pt-2">
+<a class="inline-flex w-full items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-primary-container text-on-primary font-semibold text-sm" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="login">login</span>
+<span>Login Admin</span>
+</a>
+</div>
+</div>
+</header>
+<main>
+<!-- Page Header -->
+<section class="relative overflow-hidden bg-gradient-to-br from-primary-fixed/40 via-surface-container-lowest to-secondary-fixed/30 py-14 lg:py-20">
+<div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-sm font-medium text-on-surface-variant mb-5">
+<a class="hover:text-primary transition-colors" href="#">Beranda</a>
+<span class="material-symbols-outlined text-base text-outline" data-icon="chevron_right">chevron_right</span>
+<span class="text-primary font-semibold">Fasilitas</span>
+</nav>
+<!-- Title & Description -->
+<div class="max-w-3xl">
+<h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-headline text-on-surface tracking-tight leading-tight mb-4">
+            Fasilitas Kesehatan Kampus
+          </h1>
+<p class="text-base sm:text-lg text-on-surface-variant leading-relaxed">
+            Sarana pelayanan medis yang bersih, modern, dan terstandar untuk mendukung kesehatan mahasiswa serta civitas akademika—mulai dari konsultasi dokter umum, tindakan P3K darurat, konseling psikologis, hingga apotek mini kampus.
+          </p>
+</div>
+</div>
+</section>
+<!-- 2x2 Facilities Grid -->
+<section class="py-12 lg:py-16 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+<!-- Kartu 1: Ruang Pemeriksaan Poli Umum -->
+<article class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.05)] hover:shadow-[0_14px_40px_rgba(3,105,161,0.1)] transition-all duration-300 border border-outline-variant/30 flex flex-col">
+<div class="aspect-[16/10] w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A bright, modern, and spotless university clinic general examination room in a clean light-mode aesthetic. Features a white medical examination bed, a sleek doctor's desk with a computer, diagnostic wall-mounted instruments, and large frosted windows letting in soft natural daylight. The color palette combines crisp whites, calming medical blues, and subtle mint green accents, creating a trustworthy, hygienic, and welcoming atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0nvXuaEeObEZX9RFkp_O2jBguxhwQERX0OWlbyvoBUSAaczKFQmbL0gWZmABoK2oQf1DJIfxSRLhzIQfpxrqGtuE-iWuynQdMT4axxatp0w6ZZZR30d2vvM2m0_lnOU3559G2jkNcXHKlBp9t5mNCVc-Ddr0E4yaRt5C6KdadVRxzDHDxWXm0ZbYdmGCOxcPZmmSxsThPA3-7k3s1wkRLIQTMe9B6gOEY4ZnvxnfAGT57CovxeRgpJ80o_ohfa20"/>
+</div>
+<div class="p-7 lg:p-8 flex flex-col flex-1 justify-between">
+<div>
+<h2 class="text-xl lg:text-2xl font-bold font-headline text-on-surface mb-3 group-hover:text-primary transition-colors">
+                  Ruang Pemeriksaan Poli Umum
+                </h2>
+<p class="text-on-surface-variant text-sm lg:text-base leading-relaxed mb-6">
+                  Ruang konsultasi medis umum yang dilengkapi meja pemeriksaan dokter, tempat tidur pasien ergonomis, serta perangkat diagnostik standar seperti tensimeter digital, stetoskop, dan termometer inframerah untuk pemeriksaan fisik menyeluruh.
+                </p>
+</div>
+<div class="flex flex-wrap items-center gap-2.5 pt-2">
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-primary-fixed/60 text-on-primary-fixed-variant">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                  Lantai 1 — Ruang 101 &amp; 102
+                </span>
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-secondary-fixed/60 text-on-secondary-fixed-variant">
+<span class="material-symbols-outlined text-sm" data-icon="check_circle">check_circle</span>
+                  2 ruang pemeriksaan aktif
+                </span>
+</div>
+</div>
+</article>
+<!-- Kartu 2: Ruang Tindakan & P3K Darurat -->
+<article class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.05)] hover:shadow-[0_14px_40px_rgba(3,105,161,0.1)] transition-all duration-300 border border-outline-variant/30 flex flex-col">
+<div class="aspect-[16/10] w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean, well-organized campus medical treatment and emergency first aid room in a bright modern clinic. Three neatly made observation beds separated by light blue privacy curtains, an emergency medical trolley with sterile bandages, IV stands, and bright overhead clinical lighting. The visual style is crisp, professional, and reassuring, dominated by pure whites and medical blue tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQRVPduV6jpMY8tpQ1vRXb1oZLYWePXvhqp2rJ8ScUnnkHYJPstrapD2FBdmrwUgQOKY6BnxR93iG4KxUhSxD9r4V8WBYAKWD7nJlrWo1QbHqGfJjZgbaL8ZhkquoCF_ULrvusXzCFdqVxBuGFgAbP7WvzusvCuvZw94ONniZteM4mse6VRU9XGgoKrPVVg79xBMU9kdBQyhZ8qG4ntYyCnzWeQKJ8mYIsKNA8CkEvOjAXv4GfE6F_NYp1gBCKhiQ"/>
+</div>
+<div class="p-7 lg:p-8 flex flex-col flex-1 justify-between">
+<div>
+<h2 class="text-xl lg:text-2xl font-bold font-headline text-on-surface mb-3 group-hover:text-primary transition-colors">
+                  Ruang Tindakan &amp; P3K Darurat
+                </h2>
+<p class="text-on-surface-variant text-sm lg:text-base leading-relaxed mb-6">
+                  Area penanganan cepat untuk cedera ringan akibat aktivitas kampus, perawatan luka, pemasangan perban steril, serta ruang observasi sementara bagi mahasiswa yang mengalami kondisi kegawatdaruratan medis sebelum rujukan.
+                </p>
+</div>
+<div class="flex flex-wrap items-center gap-2.5 pt-2">
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-primary-fixed/60 text-on-primary-fixed-variant">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                  Lantai 1 — Ruang 109
+                </span>
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-secondary-fixed/60 text-on-secondary-fixed-variant">
+<span class="material-symbols-outlined text-sm" data-icon="medical_services">medical_services</span>
+                  3 bed observasi
+                </span>
+</div>
+</div>
+</article>
+<!-- Kartu 3: Ruang Konseling Kesehatan Mental -->
+<article class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.05)] hover:shadow-[0_14px_40px_rgba(3,105,161,0.1)] transition-all duration-300 border border-outline-variant/30 flex flex-col">
+<div class="aspect-[16/10] w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A serene, private, and welcoming university psychological counseling room designed in a modern light-mode aesthetic. Features two comfortable fabric armchairs facing each other, a small wooden coffee table with a potted indoor plant, soft warm ambient lighting, and acoustic wall panels. The palette blends soft whites, calming sage green, and subtle sky blue accents to evoke safety and tranquility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASNwZjx42ffG_U5Pp9-RsZRhdQ-rGyd3U51XsCFcysARERqnz08ctJUnNSuv3efUxT6FBQ0o2ZGEsXAH33FvHd5vORZkpn-PXm7bjY_32H6tD9id-EnPSyMKjZ8wjgaLadbUcAcvC6mblU24d_sa0Wm1txs2oRwOH-hB8e8W75JoeLp0fY7as28n126Dvgo92xwvmzVxVmP9L1iXxVjsDY1ilGx0SD2kKHNQ8Lv6PY5-n-Y8tK2CIS6ViBd6RMhGk"/>
+</div>
+<div class="p-7 lg:p-8 flex flex-col flex-1 justify-between">
+<div>
+<h2 class="text-xl lg:text-2xl font-bold font-headline text-on-surface mb-3 group-hover:text-primary transition-colors">
+                  Ruang Konseling Kesehatan Mental
+                </h2>
+<p class="text-on-surface-variant text-sm lg:text-base leading-relaxed mb-6">
+                  Ruangan kedap suara dengan pencahayaan hangat dan tata ruang yang tenang untuk menjaga privasi penuh. Dirancang khusus agar mahasiswa merasa aman dan nyaman saat menjalani sesi konsultasi psikologis bersama konselor profesional.
+                </p>
+</div>
+<div class="flex flex-wrap items-center gap-2.5 pt-2">
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-primary-fixed/60 text-on-primary-fixed-variant">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                  Lantai 2 — Ruang 201
+                </span>
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-secondary-fixed/60 text-on-secondary-fixed-variant">
+<span class="material-symbols-outlined text-sm" data-icon="psychology">psychology</span>
+                  1–3 orang privat
+                </span>
+</div>
+</div>
+</article>
+<!-- Kartu 4: Apotek Mini Kampus -->
+<article class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.05)] hover:shadow-[0_14px_40px_rgba(3,105,161,0.1)] transition-all duration-300 border border-outline-variant/30 flex flex-col">
+<div class="aspect-[16/10] w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean, well-lit campus mini pharmacy featuring neatly organized white medicine shelves, glass-front cabinets stocked with essential medications and vitamins, and a sleek service counter. Bright modern clinic interior with crisp white surfaces, medical blue signage, and fresh green accents, conveying efficiency, hygiene, and accessible healthcare." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNJdsJPtcTgmT10k1jqwnumVlC-gGi8Mz8e1HFumAGgOA50D0oFnwcyy94KVS-56NjxthqGSDCaH0lWCTt-6yLoAXnjoI34adrQ2eGPmCajYdXS2vFWlV9S7ldLxFULKVvSsm_1t_bxdwH5nhLcvuDLqdjjsNzMVCW-e0QP8cFPofsrUHLgwMuqtu0Wn7AoER-dTPIKhjpt6KbzMLt_zuppxqZoZSP5i9OYYbblsfMhXQMTxIK6UEtll8WMGrSiw8"/>
+</div>
+<div class="p-7 lg:p-8 flex flex-col flex-1 justify-between">
+<div>
+<h2 class="text-xl lg:text-2xl font-bold font-headline text-on-surface mb-3 group-hover:text-primary transition-colors">
+                  Apotek Mini Kampus
+                </h2>
+<p class="text-on-surface-variant text-sm lg:text-base leading-relaxed mb-6">
+                  Unit pelayanan farmasi yang tertata rapi untuk menyediakan obat-obatan esensial, suplemen vitamin, serta perbekalan kesehatan dasar sesuai resep dokter klinik, memastikan mahasiswa mendapatkan obat secara cepat dan tepat.
+                </p>
+</div>
+<div class="flex flex-wrap items-center gap-2.5 pt-2">
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-primary-fixed/60 text-on-primary-fixed-variant">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                  Lantai 1 — Loket Timur
+                </span>
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-secondary-fixed/60 text-on-secondary-fixed-variant">
+<span class="material-symbols-outlined text-sm" data-icon="medication">medication</span>
+                  Pelayanan cepat 1 loket
+                </span>
+</div>
+</div>
+</article>
+</div>
+<!-- Paginasi -->
+<nav aria-label="Navigasi Halaman Fasilitas" class="mt-14 flex items-center justify-center gap-2">
+<button class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-medium text-outline bg-surface-container-low/60 cursor-not-allowed" disabled="" type="button">
+<span class="material-symbols-outlined text-lg" data-icon="chevron_left">chevron_left</span>
+<span>Sebelumnya</span>
+</button>
+<button aria-current="page" class="w-10 h-10 rounded-xl text-sm font-bold bg-primary-container text-on-primary shadow-sm transition-transform active:scale-95" type="button">
+            1
+          </button>
+<button class="w-10 h-10 rounded-xl text-sm font-semibold text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors active:scale-95" type="button">
+            2
+          </button>
+<button class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-semibold text-primary bg-primary-fixed/40 hover:bg-primary-fixed/70 transition-colors active:scale-95" type="button">
+<span>Berikutnya</span>
+<span class="material-symbols-outlined text-lg" data-icon="chevron_right">chevron_right</span>
+</button>
+</nav>
+</div>
+</section>
+<!-- Bagian CTA Kontak Kunjungan Singkat -->
+<section class="py-12 lg:py-16 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="rounded-3xl bg-gradient-to-r from-primary-fixed/50 via-surface-container-low to-secondary-fixed/40 p-8 sm:p-10 lg:p-12 shadow-sm border border-outline-variant/30 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+<div class="max-w-2xl space-y-3">
+<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-surface-container-lowest text-secondary text-xs font-bold shadow-sm">
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+<span>Jam Operasional Klinik</span>
+</div>
+<h2 class="text-2xl sm:text-3xl font-bold font-headline text-on-surface tracking-tight">
+              Butuh Informasi Kunjungan atau Jadwal Layanan?
+            </h2>
+<p class="text-on-surface-variant text-sm sm:text-base leading-relaxed">
+              Pusat Kesehatan Kampus melayani mahasiswa dan civitas akademika setiap hari Senin – Jumat pukul 08.00 – 16.00 WIB, serta layanan P3K siaga pada jam perkuliahan.
+            </p>
+</div>
+<div class="flex flex-wrap items-center gap-4 shrink-0">
+<a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-primary-container text-on-primary font-semibold text-sm hover:bg-primary transition-all duration-200 active:scale-95 shadow-sm" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="call">call</span>
+<span>Hubungi Kami</span>
+</a>
+<a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-surface-container-lowest text-primary font-semibold text-sm hover:bg-primary-fixed/30 transition-all duration-200 active:scale-95 border border-outline-variant/50" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="map">map</span>
+<span>Lihat Lokasi &amp; Kontak</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-primary dark:bg-inverse-surface text-on-primary dark:text-inverse-on-surface">
+<div class="max-w-7xl mx-auto px-6 lg:px-8 py-12 flex flex-col md:flex-row justify-between gap-8">
+<!-- Brand & Copyright -->
+<div class="space-y-4 max-w-sm">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-xl bg-surface-container-lowest/15 flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-xl" data-icon="local_hospital" style="font-variation-settings: 'FILL' 1;">local_hospital</span>
+</div>
+<span class="text-xl font-bold font-headline text-on-primary dark:text-inverse-on-surface">Pusat Kesehatan Kampus</span>
+</div>
+<p class="text-sm text-on-primary-container leading-relaxed">
+          Portal layanan kesehatan terpadu untuk mendukung kesejahteraan fisik dan mental mahasiswa serta seluruh civitas akademika.
+        </p>
+<p class="text-xs text-on-primary-container pt-2">
+          © 2025 Portal Pusat Kesehatan Kampus. Hak Cipta Dilindungi.
+        </p>
+</div>
+<!-- Footer Links -->
+<div class="flex flex-col sm:flex-row gap-8 sm:gap-16">
+<div>
+<h3 class="text-sm font-bold text-on-primary mb-4">Navigasi</h3>
+<ul class="space-y-2.5 text-sm">
+<li><a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Beranda</a></li>
+<li><a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Profil</a></li>
+<li><a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Layanan</a></li>
+<li><a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Artikel</a></li>
+<li><a class="text-on-primary dark:text-inverse-primary font-bold hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Fasilitas</a></li>
+<li><a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Kontak</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-sm font-bold text-on-primary mb-4">Informasi Kontak</h3>
+<ul class="space-y-2.5 text-sm text-on-primary-container">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base" data-icon="location_on">location_on</span>
+<span>Gedung Klinik Kampus, Lantai 1–2</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base" data-icon="call">call</span>
+<span>(021) 555-0192</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base" data-icon="mail">mail</span>
+<span>klinik@kampus.ac.id</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</footer>
+<script>
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+  </script>
+</body></html>
