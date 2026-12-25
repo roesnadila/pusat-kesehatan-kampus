@@ -7,11 +7,12 @@ Tanggal: 2026-12-25
 - Node.js: v24.19.0
 - npm: 11.17.0
 - Git: git version 2.56.0.windows.2
-- MySQL Lokal (tersedia): MySQL 8.0.30 (Laragon) & MariaDB 10.4.32 (XAMPP)
-- Status Port 3306 saat pengecekan: Tidak aktif (Layanan MySQL Laragon/XAMPP belum dijalankan)
+- MySQL Lokal (aktif): MySQL 8.0.30 (Laragon, port 3306 AKTIF) — database `pusat_kesehatan_kampus`
+- Status Migrasi & Seed MySQL 8.0.30: 9 migration selesai, seeder selesai (driver=mysql)
 - Ekstensi PHP 8.3 terverifikasi: pdo_mysql, pdo_pgsql, pgsql, pdo_sqlite, curl, mbstring, openssl, gd, fileinfo, intl, xml, zip (-d extension=zip)
-- Vite Build: public/build/assets/app-CvcjmyNn.css (77.83 kB), app-CdGuk8vS.js (53.44 kB)
-- PHPUnit Test Result: 14 tests, 14 passed, 95 assertions (2.64 s)
-- Seeded Database Row Counts: users=2, health_services=8, health_articles=6, announcements=4, facilities=4, hero_slides=3
-- Stitch Project ID (aktif): projects/14889181075042787878 (Portal Pusat Kesehatan Kampus (Project 32))
+- Vite Build: public/build/assets/app-CQb2C2aR.css (94.18 kB), app-CdGuk8vS.js (53.44 kB)
+- PHPUnit Test Result: 14 tests, 14 passed, 95 assertions
+- Seeded Database Row Counts (MySQL): users=2, health_services=8, health_articles=6, announcements=4, facilities=4, hero_slides=3
+- Stitch Project ID (aktif): projects/14889181075042787878 (Portal Pusat Kesehatan Kampus (Project 32), 12 layar HTML diekspor, 3 revisi)
 - Stitch Design System: assets/13500043094832519433
+- Git Repository: branch `main` (commit awal bersih tanpa `.env` / secret)
