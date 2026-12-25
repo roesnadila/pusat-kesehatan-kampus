@@ -15,4 +15,10 @@ Tanggal: 2026-12-25
 - Seeded Database Row Counts (MySQL): users=2, health_services=8, health_articles=6, announcements=4, facilities=4, hero_slides=3
 - Stitch Project ID (aktif): projects/14889181075042787878 (Portal Pusat Kesehatan Kampus (Project 32), 12 layar HTML diekspor, 3 revisi)
 - Stitch Design System: assets/13500043094832519433
-- Git Repository: branch `main` (commit awal bersih tanpa `.env` / secret)
+- Git Repository: branch `main` — https://github.com/roesnadila/pusat-kesehatan-kampus
+- Supabase Project (aktif): pusat-kesehatan-media (rgctbofxjxrtrixtcepv, region ap-southeast-1) — Data API NONAKTIF
+- Supabase PostgreSQL: 14 tabel aktif di schema public (users=2, health_services=8, health_articles=6, announcements=4, facilities=4, hero_slides=3)
+- Supabase Storage (S3): bucket publik `pusat-kesehatan-media` (14 gambar `.jpg` di folder `seed/`, HTTP 200 OK)
+- Vercel Production URL: https://pusat-kesehatan-kampus.vercel.app (HTTP 200, HTTPS/HSTS aktif, PHP 8.3.8 via vercel-php@0.7.4)
+- Verifikasi Online End-to-End: Halaman publik 1366px & 360px PASS, Admin login & CRUD (`Uji Online Sementara` create->public 200->delete) PASS, `/admin/media` disk S3 PASS (13/13 gambar), Editor 403 Forbidden di `/admin/users` PASS
+- Catatan Perbaikan Bug Produksi: Mengganti `env('SEED_ADMIN_PASSWORD', ...)` kosong di `DatabaseSeeder.php` agar string kosong tidak meng-override password default seeder.

@@ -10,6 +10,8 @@ Aplikasi web resmi **Portal Pusat Kesehatan Kampus** untuk memenuhi ketentuan **
 | Nama Website | Portal Pusat Kesehatan Kampus |
 | Modul Khusus | Jadwal Layanan (`health_services`) & Artikel Kesehatan (`health_articles`) |
 | Dosen Pengampu | Arifin Noor Asyikin |
+| URL Online (Vercel) | [https://pusat-kesehatan-kampus.vercel.app](https://pusat-kesehatan-kampus.vercel.app) |
+| Repository GitHub | [https://github.com/roesnadila/pusat-kesehatan-kampus](https://github.com/roesnadila/pusat-kesehatan-kampus) |
 
 ---
 
@@ -167,6 +169,6 @@ Jalankan dari terminal lokal dengan mengisi environment variable sesi (atau seme
 | 7 | OpenCode (`v2.5.1`), Laravel 13 (`v13.49.0`), & Git | Selesai — pushed ke [GitHub](https://github.com/roesnadila/pusat-kesehatan-kampus) |
 | 8 | Prompt frontend & halaman publik | Selesai dan sudah diuji (desktop 1366 px & mobile 360 px) |
 | 9 | Prompt backend, migration, auth, RBAC, CRUD & feature test | Selesai dan sudah diuji (`MySQL 8.0.30` & `php artisan test` 14/14 PASS) |
-| 10 | Proyek Supabase & Data API nonaktif | Selesai — `pusat-kesehatan-media` (`rgctbofxjxrtrixtcepv`), bukti `docs/screenshots/14-supabase-dashboard-data-api-off.png`, bucket publik dibuat |
-| 11 | Migrasi MySQL → PostgreSQL Supabase & Storage | Menunggu kredensial privat DB & S3 di `.env.production` lokal |
-| 12 | Deploy ke Vercel & uji online | Menunggu login Vercel & pengisian Environment Variables |
+| 10 | Proyek Supabase & Data API nonaktif | Selesai — `pusat-kesehatan-media` (`rgctbofxjxrtrixtcepv`), Data API **nonaktif**, bukti `docs/screenshots/14-supabase-dashboard-data-api-off.png` |
+| 11 | Migrasi MySQL → PostgreSQL Supabase & Storage | Selesai dan teruji — 14 tabel PostgreSQL aktif, 14 gambar di bucket publik `pusat-kesehatan-media/seed/`, bukti `docs/screenshots/16-supabase-storage-bucket.png` |
+| 12 | Deploy ke Vercel & uji online | Selesai dan teruji — live di [https://pusat-kesehatan-kampus.vercel.app](https://pusat-kesehatan-kampus.vercel.app) (publik, Admin, Editor 403, CRUD & Storage S3 teruji), bukti `docs/screenshots/17-vercel-live-url.png` |

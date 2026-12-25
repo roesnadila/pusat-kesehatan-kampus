@@ -15,11 +15,17 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
+        $adminPassword = env('SEED_ADMIN_PASSWORD');
+        $adminPassword = is_string($adminPassword) && $adminPassword !== '' ? $adminPassword : 'AdminKampus#32';
+
+        $editorPassword = env('SEED_EDITOR_PASSWORD');
+        $editorPassword = is_string($editorPassword) && $editorPassword !== '' ? $editorPassword : 'EditorKampus#32';
+
         $admin = User::updateOrCreate(
             ['email' => 'admin@puskesmas-kampus.test'],
             [
                 'name' => 'dr. Nadia Larasati (Admin)',
-                'password' => Hash::make(env('SEED_ADMIN_PASSWORD', 'AdminKampus#32')),
+                'password' => Hash::make($adminPassword),
                 'role' => User::ROLE_ADMIN,
                 'is_active' => true,
                 'phone' => '081255500132',
@@ -31,7 +37,7 @@ class DatabaseSeeder extends Seeder
             ['email' => 'editor@puskesmas-kampus.test'],
             [
                 'name' => 'Ns. Siska Wulandari (Editor)',
-                'password' => Hash::make(env('SEED_EDITOR_PASSWORD', 'EditorKampus#32')),
+                'password' => Hash::make($editorPassword),
                 'role' => User::ROLE_EDITOR,
                 'is_active' => true,
                 'phone' => '081255500145',
