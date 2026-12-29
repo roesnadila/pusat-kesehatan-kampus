@@ -1,0 +1,24 @@
+Bukti Verifikasi Lingkungan Pengembangan — Portal Pusat Kesehatan Kampus (Project 32)
+Tanggal: 2026-12-25
+
+- PHP: PHP 8.3.35 (cli) (ZTS Visual C++ 2019 x64) — C:\laragon\bin\php\php-8.3.35-Win32-vs16-x64\php.exe
+- Laravel: Laravel Framework 13.49.0
+- OpenCode: opencode v2.5.1
+- Node.js: v24.19.0
+- npm: 11.17.0
+- Git: git version 2.56.0.windows.2
+- MySQL Lokal (aktif): MySQL 8.0.30 (Laragon, port 3306 AKTIF) — database `pusat_kesehatan_kampus`
+- Status Migrasi & Seed MySQL 8.0.30: 9 migration selesai, seeder selesai (driver=mysql)
+- Ekstensi PHP 8.3 terverifikasi: pdo_mysql, pdo_pgsql, pgsql, pdo_sqlite, curl, mbstring, openssl, gd, fileinfo, intl, xml, zip (-d extension=zip)
+- Vite Build: public/build/assets/app-CQb2C2aR.css (94.18 kB), app-CdGuk8vS.js (53.44 kB)
+- PHPUnit Test Result: 14 tests, 14 passed, 95 assertions
+- Seeded Database Row Counts (MySQL): users=2, health_services=8, health_articles=6, announcements=4, facilities=4, hero_slides=3
+- Stitch Project ID (aktif): projects/14889181075042787878 (Portal Pusat Kesehatan Kampus (Project 32), 12 layar HTML diekspor, 3 revisi)
+- Stitch Design System: assets/13500043094832519433
+- Git Repository: branch `main` — https://github.com/roesnadila/pusat-kesehatan-kampus
+- Supabase Project (aktif): pusat-kesehatan-media (rgctbofxjxrtrixtcepv, region ap-southeast-1) — Data API NONAKTIF
+- Supabase PostgreSQL: 14 tabel aktif di schema public (users=2, health_services=8, health_articles=6, announcements=4, facilities=4, hero_slides=3)
+- Supabase Storage (S3): bucket publik `pusat-kesehatan-media` (14 gambar `.jpg` di folder `seed/`, HTTP 200 OK)
+- Vercel Production URL: https://pusat-kesehatan-kampus.vercel.app (HTTP 200, HTTPS/HSTS aktif, PHP 8.3.8 via vercel-php@0.7.4)
+- Verifikasi Online End-to-End: Halaman publik 1366px & 360px PASS, Admin login & CRUD (`Uji Online Sementara` create->public 200->delete) PASS, `/admin/media` disk S3 PASS (13/13 gambar), Editor 403 Forbidden di `/admin/users` PASS
+- Catatan Perbaikan Bug Produksi: Mengganti `env('SEED_ADMIN_PASSWORD', ...)` kosong di `DatabaseSeeder.php` agar string kosong tidak meng-override password default seeder.

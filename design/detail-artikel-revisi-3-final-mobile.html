@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+
+<html class="light scroll-smooth" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detail Artikel Kesehatan - Portal Pusat Kesehatan Kampus</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-container": "#0069a0",
+            "inverse-surface": "#283044",
+            "primary-fixed": "#cde5ff",
+            "on-surface": "#131b2e",
+            "on-background": "#131b2e",
+            "on-primary-container": "#cbe4ff",
+            "surface-variant": "#dae2fd",
+            "on-surface-variant": "#40474f",
+            "primary-fixed-dim": "#94ccff",
+            "error": "#ba1a1a",
+            "on-secondary": "#ffffff",
+            "inverse-primary": "#94ccff",
+            "on-secondary-fixed-variant": "#005137",
+            "surface-container-high": "#e2e7ff",
+            "surface-container-lowest": "#ffffff",
+            "error-container": "#ffdad6",
+            "on-tertiary-container": "#cae4ff",
+            "tertiary-fixed-dim": "#93ccff",
+            "secondary-fixed": "#85f8c4",
+            "secondary-fixed-dim": "#68dba9",
+            "surface-bright": "#faf8ff",
+            "on-primary-fixed-variant": "#004b74",
+            "background": "#faf8ff",
+            "primary-container": "#0369a1",
+            "on-primary-fixed": "#001d32",
+            "on-secondary-container": "#00714e",
+            "on-primary": "#ffffff",
+            "inverse-on-surface": "#eef0ff",
+            "surface-container-highest": "#dae2fd",
+            "on-tertiary-fixed": "#001d31",
+            "on-tertiary-fixed-variant": "#004b73",
+            "on-tertiary": "#ffffff",
+            "outline": "#707881",
+            "surface-container": "#eaedff",
+            "surface-container-low": "#f2f3ff",
+            "on-error": "#ffffff",
+            "tertiary-fixed": "#cce5ff",
+            "primary": "#00507d",
+            "outline-variant": "#c0c7d1",
+            "secondary-container": "#82f5c1",
+            "on-error-container": "#93000a",
+            "surface-dim": "#d2d9f4",
+            "on-secondary-fixed": "#002114",
+            "tertiary": "#00507b",
+            "secondary": "#006c4a",
+            "surface-tint": "#006399",
+            "surface": "#faf8ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {},
+          "fontFamily": {
+            "headline": [
+              "Plus Jakarta Sans"
+            ],
+            "display": [
+              "Plus Jakarta Sans"
+            ],
+            "body": [
+              "Plus Jakarta Sans"
+            ],
+            "label": [
+              "Plus Jakarta Sans"
+            ]
+          },
+          "fontSize": {}
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface font-body antialiased selection:bg-primary-fixed selection:text-on-primary-fixed overflow-x-hidden">
+<!-- 1. Sticky TopNavBar (Mobile-first 360px) -->
+<header class="sticky top-0 w-full z-50 bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+<!-- Brand Logo + Name -->
+<a class="flex items-center gap-2.5 min-w-0" href="#">
+<div class="w-9 h-9 rounded-xl bg-primary-container text-on-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">local_hospital</span>
+</div>
+<span class="text-base sm:text-xl font-bold font-headline text-primary dark:text-inverse-primary tracking-tight truncate">Pusat Kesehatan Kampus</span>
+</a>
+<!-- Desktop Nav (Hidden on Mobile) -->
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-sm" href="#">Beranda</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-sm" href="#">Profil</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-sm" href="#">Layanan</a>
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary dark:border-inverse-primary pb-1 text-sm" href="#">Artikel</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-sm" href="#">Fasilitas</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-sm" href="#">Kontak</a>
+</nav>
+<!-- Mobile Hamburger Button -->
+<button aria-label="Buka menu navigasi" class="md:hidden w-10 h-10 rounded-xl bg-surface-container-low text-primary flex items-center justify-center active:scale-95 transition-all duration-200 shrink-0" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined text-[22px]">menu</span>
+</button>
+</div>
+<!-- Mobile Dropdown Menu -->
+<div class="hidden md:hidden bg-surface-container-lowest shadow-md px-4 pb-4 pt-2 space-y-1" id="mobile-menu">
+<a class="block px-3 py-2.5 rounded-xl text-sm font-medium text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors" href="#">Beranda</a>
+<a class="block px-3 py-2.5 rounded-xl text-sm font-medium text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors" href="#">Profil</a>
+<a class="block px-3 py-2.5 rounded-xl text-sm font-medium text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors" href="#">Layanan</a>
+<a class="block px-3 py-2.5 rounded-xl text-sm font-bold bg-primary-fixed/40 text-primary" href="#">Artikel</a>
+<a class="block px-3 py-2.5 rounded-xl text-sm font-medium text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors" href="#">Fasilitas</a>
+<a class="block px-3 py-2.5 rounded-xl text-sm font-medium text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors" href="#">Kontak</a>
+<div class="pt-2">
+<a class="block w-full text-center px-4 py-2.5 rounded-xl bg-primary-container text-on-primary text-sm font-semibold active:scale-95 transition-all" href="#">Login Admin</a>
+</div>
+</div>
+</header>
+<main class="max-w-xl mx-auto">
+<!-- Breadcrumb Ringkas -->
+<div class="px-4 pt-4 pb-2">
+<a class="inline-flex items-center gap-1.5 text-xs font-semibold text-primary-container hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">arrow_back</span>
+<span>Artikel Kesehatan</span>
+</a>
+</div>
+<!-- 2. Kategori Pill, Judul H1, dan Lead Paragraph -->
+<article class="px-4 pt-2 pb-6">
+<div class="mb-3">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container text-xs font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+          Kesehatan Mental
+        </span>
+</div>
+<h1 class="text-[26px] leading-[1.25] font-extrabold font-headline text-on-surface tracking-tight mb-3">
+        Menjaga Kesehatan Mental Mahasiswa di Tengah Padatnya Tugas Akademik
+      </h1>
+<p class="text-[15px] leading-[1.65] text-on-surface-variant font-normal mb-5">
+        Tekanan tugas, ujian, dan organisasi sering kali memicu kelelahan emosional. Kenali langkah praktis untuk menjaga pikiran tetap tenang dan produktif selama masa kuliah.
+      </p>
+<!-- 3. Kartu Informasi Penulis + Metadata Horizontal -->
+<div class="p-3.5 rounded-2xl bg-surface-container-low border border-outline-variant/40 mb-5">
+<div class="flex items-center gap-3">
+<img class="w-11 h-11 rounded-full object-cover shrink-0 ring-2 ring-surface-container-lowest shadow-sm" data-alt="A warm, professional portrait of an Indonesian female clinical psychologist in her early thirties wearing a neat medical coat over soft blue attire, smiling gently in a bright modern campus clinic office with soft natural daylight, clean light-mode healthcare aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYm7QoUuP52kShwN4Lp8VXypR16hvGsAr0oJ5YL-IJOI8WP0f96RqipLpMzen5AI0vGL_rpAvS0o67eZQ3oYePT1z0JDHxNlInWej9HIoRS2mfMf9MeGQXsypTeLgxyvu2E_Z85KvQyd_PJwqMY6CCW50D36iWMFb4Bxxfa2E5J4gFMFd_dm-4gr-ABtjlDX2qP94J_RlNLlGFOhOs54hbFqxeJR2xeG9NfAdm-X-QmnnQrYOz05ihLHlf1wjMmIc"/>
+<div class="min-w-0 flex-1">
+<div class="flex items-center gap-1.5 flex-wrap">
+<p class="text-sm font-bold text-on-surface truncate">Dr. Nadia Rahma, M.Psi.</p>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-secondary-container/50 text-on-secondary-container text-[10px] font-bold shrink-0">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+                Ditinjau Medis
+              </span>
+</div>
+<p class="text-xs text-on-surface-variant truncate mt-0.5">Psikolog Klinis Pusat Kesehatan Kampus</p>
+</div>
+</div>
+<div class="mt-3 pt-2.5 border-t border-outline-variant/40 flex items-center gap-4 text-xs text-on-surface-variant font-medium">
+<span class="inline-flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-primary-container">calendar_today</span>
+            22 Des 2026
+          </span>
+<span class="text-outline-variant">•</span>
+<span class="inline-flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-primary-container">schedule</span>
+            4 mnt baca
+          </span>
+</div>
+</div>
+<!-- 4. Gambar Utama 16:9 Rounded-2xl + Caption -->
+<figure class="mb-6">
+<div class="w-full aspect-video rounded-2xl overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A comfortable, welcoming university campus counseling room bathed in soft natural light, featuring two cozy armchairs, indoor green plants, a warm wooden coffee table, and calming medical blue and soft mint accents, modern clean light-mode healthcare interior photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAECiFUHStKfv3Geh4XhR5-mxIPQOvbpAvJ7-UtX6gT2ISTK285VRl2D9fCiLIbLdOUzj8EcR5Q435PwQ0v9k1R0uZIg8O2QpoiSqLr9vGQaIH6W0vqk3KMOzt5QQRJ8BH1aDG-CYy_cTUA7aexrsUyUoXxMyqb04p9qneodw5ki0z9ciCAftVIYaf9ln3gndqirKQ_mgf-WTXtvI_WngiGkxjEQVxoj0etjTmT_XMXd05dY8fW98OIUmRL0RGPTEs"/>
+</div>
+<figcaption class="mt-2 text-[11px] text-on-surface-variant text-center font-medium">
+          Ilustrasi edukasi kesehatan — Tim Promosi Kesehatan Kampus
+        </figcaption>
+</figure>
+<!-- 5. Accordion Daftar Isi Artikel -->
+<div class="mb-7 rounded-2xl bg-surface-container-low border border-outline-variant/40 overflow-hidden">
+<button aria-expanded="false" class="w-full px-4 py-3.5 flex items-center justify-between text-left active:bg-surface-container transition-colors" id="toc-toggle" type="button">
+<span class="flex items-center gap-2 text-sm font-bold text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-primary-container">format_list_bulleted</span>
+            Daftar Isi Artikel
+          </span>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform duration-200" id="toc-icon">expand_more</span>
+</button>
+<div class="hidden px-4 pb-4 pt-1 border-t border-outline-variant/30 space-y-2 text-[13px] font-medium text-primary-container" id="toc-content">
+<a class="block py-1 hover:underline" href="#bagian-1">1. Memahami Tekanan Akademik pada Mahasiswa</a>
+<a class="block py-1 hover:underline" href="#bagian-2">2. Langkah Sederhana Menjaga Keseimbangan Pikiran</a>
+<a class="block py-1 hover:underline" href="#bagian-3">3. Dukungan Penuh dari Pusat Kesehatan Kampus</a>
+</div>
+</div>
+<!-- 6. Isi Artikel Nyaman Baca (15px, line-height 1.75) -->
+<div class="space-y-6 text-[15px] leading-[1.75] text-on-surface">
+<!-- Subjudul 1 -->
+<section class="scroll-mt-20 space-y-3" id="bagian-1">
+<h2 class="text-lg font-bold font-headline text-on-surface pl-3 border-l-4 border-primary-container leading-snug">
+            1. Memahami Tekanan Akademik pada Mahasiswa
+          </h2>
+<p class="text-on-surface-variant">
+            Masa perkuliahan merupakan fase transisi yang menuntut kemandirian tinggi. Tumpukan tugas mingguan, persiapan ujian tengah semester, hingga tanggung jawab organisasi sering membuat mahasiswa mengabaikan sinyal kelelahan tubuh dan pikiran.
+          </p>
+<p class="text-on-surface-variant">
+            Stres akademik yang tidak dikelola dengan baik dapat menurunkan konsentrasi, mengganggu pola tidur, dan memicu kecemasan berkepanjangan. Mengenali batas kemampuan diri adalah langkah awal yang paling bijak.
+          </p>
+</section>
+<!-- Subjudul 2 + Daftar Poin Ceklis Hijau -->
+<section class="scroll-mt-20 space-y-3" id="bagian-2">
+<h2 class="text-lg font-bold font-headline text-on-surface pl-3 border-l-4 border-primary-container leading-snug">
+            2. Langkah Sederhana Menjaga Keseimbangan Pikiran
+          </h2>
+<p class="text-on-surface-variant">
+            Anda tidak perlu menunggu liburan panjang untuk memulihkan energi mental. Terapkan kebiasaan kecil berikut secara konsisten setiap hari:
+          </p>
+<ul class="space-y-2.5 pt-1">
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[20px] text-secondary shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-on-surface-variant"><strong class="text-on-surface font-semibold">Terapkan teknik Pomodoro:</strong> Belajar fokus 25 menit lalu istirahat 5 menit agar otak tidak cepat jenuh.</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[20px] text-secondary shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-on-surface-variant"><strong class="text-on-surface font-semibold">Jaga kualitas tidur:</strong> Usahakan tidur 7–8 jam per malam dan kurangi layar gawai 30 menit sebelum tidur.</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[20px] text-secondary shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-on-surface-variant"><strong class="text-on-surface font-semibold">Tetap terhubung secara sosial:</strong> Luangkan waktu bercerita dengan teman dekat atau keluarga di sela kesibukan.</span>
+</li>
+</ul>
+</section>
+<!-- Kotak Blockquote Kutipan Dokter -->
+<blockquote class="p-4 rounded-2xl bg-primary-fixed/35 border-l-4 border-primary-container">
+<p class="text-[14.5px] leading-[1.7] text-on-surface italic font-medium">
+            “Meminta bantuan saat merasa kewalahan bukanlah tanda kelemahan, melainkan bentuk kepedulian terbaik terhadap masa depan dan kesehatan diri sendiri.”
+          </p>
+<footer class="mt-2 text-xs font-bold text-primary-container">
+            — Dr. Nadia Rahma, M.Psi., Psikolog Klinis
+          </footer>
+</blockquote>
+<!-- Subjudul 3 -->
+<section class="scroll-mt-20 space-y-3" id="bagian-3">
+<h2 class="text-lg font-bold font-headline text-on-surface pl-3 border-l-4 border-primary-container leading-snug">
+            3. Dukungan Penuh dari Pusat Kesehatan Kampus
+          </h2>
+<p class="text-on-surface-variant">
+            Pusat Kesehatan Kampus menyediakan layanan konseling psikologis gratis bagi seluruh mahasiswa aktif. Sesi konsultasi berlangsung secara tatap muka maupun daring dengan jaminan kerahasiaan penuh.
+          </p>
+</section>
+<!-- Kotak Callout "Kapan Perlu Konseling?" -->
+<div class="p-4 rounded-2xl bg-secondary-container/30 border-l-4 border-secondary">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[20px] text-secondary shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">info</span>
+<div class="space-y-1.5">
+<h3 class="text-sm font-bold text-on-secondary-container">Kapan Perlu Konseling?</h3>
+<p class="text-[13.5px] leading-[1.65] text-on-surface-variant">
+                Segera jadwalkan sesi konseling jika Anda mengalami sulit tidur lebih dari 2 minggu, kehilangan minat pada aktivitas harian, atau merasa cemas berlebihan hingga mengganggu perkuliahan.
+              </p>
+</div>
+</div>
+</div>
+</div>
+<!-- 7. Bar Aksi "Bagikan Artikel" + Tombol CTA -->
+<div class="mt-8 pt-6 border-t border-outline-variant/40 space-y-5">
+<div>
+<p class="text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-2.5">Bagikan Artikel</p>
+<div class="grid grid-cols-2 gap-3">
+<button class="w-full py-2.5 px-3 rounded-xl bg-surface-container-low border border-outline-variant/60 text-on-surface text-xs font-semibold flex items-center justify-center gap-1.5 active:scale-95 transition-all" id="copy-link-btn" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary-container">content_copy</span>
+<span id="copy-link-text">Salin Tautan</span>
+</button>
+<a class="w-full py-2.5 px-3 rounded-xl bg-secondary-container/40 text-on-secondary-container text-xs font-semibold flex items-center justify-center gap-1.5 active:scale-95 transition-all" href="https://wa.me/?text=Menjaga%20Kesehatan%20Mental%20Mahasiswa%20-%20Pusat%20Kesehatan%20Kampus" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">share</span>
+<span>WhatsApp</span>
+</a>
+</div>
+</div>
+<div class="space-y-2.5">
+<a class="w-full py-3.5 px-5 rounded-xl bg-primary-container text-on-primary text-sm font-bold flex items-center justify-center gap-2 shadow-sm hover:bg-primary active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">event_available</span>
+<span>Lihat Jadwal Konseling</span>
+</a>
+<a class="w-full py-3 px-5 rounded-xl bg-surface-container-low text-on-surface-variant text-sm font-semibold flex items-center justify-center gap-1.5 hover:text-primary active:scale-95 transition-all" href="#">
+<span>Kembali ke Artikel</span>
+</a>
+</div>
+</div>
+</article>
+<!-- 8. Section "Artikel Terkait" (latar #F8FAFC / surface-container-low) -->
+<section class="bg-surface-container-low px-4 py-8 border-t border-outline-variant/30">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-extrabold font-headline text-on-surface">Artikel Terkait</h2>
+<a class="text-xs font-bold text-primary-container" href="#">Lihat Semua</a>
+</div>
+<div class="space-y-4">
+<!-- Card 1 -->
+<article class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm border border-outline-variant/30 flex flex-col">
+<div class="w-full aspect-[16/10] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A bright, peaceful bedroom corner for a university student with a neat bed, soft white linens, a small bedside lamp, and a morning sunlight glow, illustrating healthy sleep hygiene in a clean light-mode healthcare editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWd7TxNP_NH9DHYP0NdvhDIyQWoloosr10N5iIcOOGkexiqscIRP9I5DZ_U4R_8UHuLjHLNM5rTBddoirNcLw-qrz1a3I1b_GGEl8D0Say_zZj-5JBgnuXSILc39B870BjGHwlS17fcF93k8e0VJZ2CYB69LAAPyaLRBpr9OvSK24xvWdZUujlGZbxpmnVSyi3kYAK4nAtRfMZDlWLU9DktabHpNr46DhiptIRK06YYUmnAAGSkViB1DjEdBSUFjQ"/>
+</div>
+<div class="p-4 space-y-2">
+<div class="flex items-center justify-between text-[11px] font-semibold">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container/40 text-on-secondary-container">Gaya Hidup</span>
+<span class="text-on-surface-variant">18 Des 2026</span>
+</div>
+<h3 class="text-sm font-bold font-headline text-on-surface leading-snug">
+              Mengatasi Insomnia Akibat Kebiasaan Begadang Mengerjakan Skripsi
+            </h3>
+<a class="inline-flex items-center gap-1 text-xs font-bold text-primary-container pt-1" href="#">
+<span>Baca Selengkapnya</span>
+<span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm border border-outline-variant/30 flex flex-col">
+<div class="w-full aspect-[16/10] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A balanced, colorful healthy lunch meal prep bowl with fresh vegetables, grilled protein, and fruits on a clean white desk next to a notebook, bright natural lighting, modern student wellness and nutrition photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-uDjSP1SbCdaqipxC_VnQFG28NtQVCLxIv3LDK66aApbLiTOZ7VIIacZkQLk-8Dc3gUFnw-Q3-g0VwIRYknf3DOKVp7gaJH6KkYFqnbhlXoNWDBS61C-yuYtF7huqarB-gkyXO8FoqGJKBCxjSV9XAB9lelLTEo-CfsdJl9FzeERXtscusfsV_uXY7y5UzOcPpaoRE4F7pCRi7_gIgh-NY4O-CCepozX9XeC2IDC4x8zSKps09p5VmXTr0QlNbZI"/>
+</div>
+<div class="p-4 space-y-2">
+<div class="flex items-center justify-between text-[11px] font-semibold">
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed/50 text-primary">Gizi &amp; Nutrisi</span>
+<span class="text-on-surface-variant">14 Des 2026</span>
+</div>
+<h3 class="text-sm font-bold font-headline text-on-surface leading-snug">
+              Panduan Gizi Seimbang dan Pilihan Sarapan Praktis untuk Mahasiswa
+            </h3>
+<a class="inline-flex items-center gap-1 text-xs font-bold text-primary-container pt-1" href="#">
+<span>Baca Selengkapnya</span>
+<span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+</section>
+</main>
+<!-- 9. Footer Mobile Ringkas Biru Gelap -->
+<footer class="w-full bg-primary dark:bg-inverse-surface text-on-primary dark:text-inverse-on-surface">
+<div class="max-w-7xl mx-auto px-6 lg:px-8 py-10 flex flex-col md:flex-row justify-between gap-6">
+<div class="space-y-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[22px] text-on-primary" style="font-variation-settings: 'FILL' 1;">local_hospital</span>
+<span class="text-xl font-bold font-headline text-on-primary dark:text-inverse-on-surface">Pusat Kesehatan Kampus</span>
+</div>
+<p class="text-xs text-on-primary-container leading-relaxed max-w-xs">
+          Layanan kesehatan terpadu untuk mahasiswa dan civitas akademika.
+        </p>
+</div>
+<nav class="grid grid-cols-3 gap-x-4 gap-y-2.5 text-xs">
+<a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Beranda</a>
+<a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Profil</a>
+<a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Layanan</a>
+<a class="text-on-primary dark:text-inverse-primary font-bold hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Artikel</a>
+<a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Fasilitas</a>
+<a class="text-on-primary-container dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Kontak</a>
+</nav>
+<div class="pt-4 border-t border-on-primary/15 md:border-t-0 md:pt-0">
+<p class="text-[11px] text-on-primary-container">© 2025 Portal Pusat Kesehatan Kampus. Hak Cipta Dilindungi.</p>
+</div>
+</div>
+</footer>
+<script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    const tocToggle = document.getElementById('toc-toggle');
+    const tocContent = document.getElementById('toc-content');
+    const tocIcon = document.getElementById('toc-icon');
+    tocToggle.addEventListener('click', () => {
+      const isHidden = tocContent.classList.contains('hidden');
+      tocContent.classList.toggle('hidden');
+      tocToggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+      tocIcon.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+    });
+
+    const copyBtn = document.getElementById('copy-link-btn');
+    const copyText = document.getElementById('copy-link-text');
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+        copyText.textContent = 'Tautan Disalin!';
+        setTimeout(() => {
+          copyText.textContent = 'Salin Tautan';
+        }, 2000);
+      } catch (e) {
+        copyText.textContent = 'Tautan Disalin!';
+        setTimeout(() => {
+          copyText.textContent = 'Salin Tautan';
+        }, 2000);
+      }
+    });
+  </script>
+</body></html>

@@ -1,0 +1,58 @@
+{
+  "verified_at": "2026-12-30T06:58:09+08:00",
+  "mcp_server": "StitchMCP",
+  "connection_status": "CONNECTED",
+  "active_project": {
+    "name": "projects/14889181075042787878",
+    "url": "https://stitch.google.com/projects/14889181075042787878",
+    "title": "Portal Pusat Kesehatan Kampus (Project 32)",
+    "visibility": "PRIVATE",
+    "sharing_access_type": "RESTRICTED",
+    "user_role": "OWNER",
+    "design_system": "assets/13500043094832519433",
+    "primary_color": "#0369a1",
+    "secondary_color": "#059669",
+    "font": "Plus Jakarta Sans",
+    "canvas_node_count": 18
+  },
+  "other_projects_untouched": [
+    {
+      "name": "projects/7639557456342611228",
+      "title": "Pusat Kesehatan Kampus Poliban (Project 32)",
+      "note": "Draf awal 5 layar teal/emas; dibiarkan utuh PRIVATE/RESTRICTED"
+    },
+    {
+      "name": "projects/5547280638827858428",
+      "title": "Institutional Web Portal",
+      "note": "Proyek lain pada akun yang sama; dibiarkan utuh"
+    }
+  ],
+  "exported_screens": [
+    { "file": "design/beranda-desktop.html", "screen_id": "b950af8017934cd096368586fa7223bc", "device": "DESKTOP", "title": "Beranda - Portal Pusat Kesehatan Kampus", "canvas_xy": [0, 0] },
+    { "file": "design/beranda-mobile.html", "screen_id": "4bca521a31c542399716fd28c237aa6f", "device": "MOBILE", "title": "Beranda Mobile - Portal Pusat Kesehatan Kampus", "canvas_xy": [2656, 0] },
+    { "file": "design/profil-desktop.html", "screen_id": "8145c1d78a53440d92917890ab8331d8", "device": "DESKTOP", "title": "Profil - Portal Pusat Kesehatan Kampus", "canvas_xy": [3532, 0] },
+    { "file": "design/jadwal-layanan-revisi-1.html", "screen_id": "66d4a4c6dc084fddbbd3e6ce209a295b", "device": "DESKTOP", "title": "Jadwal & Layanan Kesehatan - Portal Pusat Kesehatan Kampus (Revisi 1)", "canvas_xy": [6188, 0] },
+    { "file": "design/jadwal-layanan-mobile.html", "screen_id": "d65cae05c1bd4c2d98f4c9d9963b5cb9", "device": "MOBILE", "title": "Jadwal & Layanan Kesehatan Mobile - Portal Pusat Kesehatan Kampus", "canvas_xy": [8844, 0] },
+    { "file": "design/artikel-kesehatan.html", "screen_id": "b1a526d077394237aaf09def67760a68", "device": "DESKTOP", "title": "Artikel & Edukasi Kesehatan - Portal Pusat Kesehatan Kampus", "canvas_xy": [9720, 0] },
+    { "file": "design/artikel-kesehatan-mobile.html", "screen_id": "35e3fa2902eb47c5b7165e93cb1ad84e", "device": "MOBILE", "title": "Artikel & Edukasi Kesehatan Mobile - Portal Pusat Kesehatan Kampus", "canvas_xy": [12376, 0] },
+    { "file": "design/detail-artikel-revisi-3.html", "screen_id": "6d594d30f0ab4cb7a43254dea7f5bac2", "device": "DESKTOP", "title": "Detail Artikel Kesehatan - Portal Pusat Kesehatan Kampus (Revisi 3 Awal)", "canvas_xy": [13252, 0] },
+    { "file": "design/fasilitas-desktop.html", "screen_id": "20aff685f6a84024b5d4d6e634923b30", "device": "DESKTOP", "title": "Fasilitas Kesehatan - Portal Pusat Kesehatan Kampus", "canvas_xy": [15908, 0] },
+    { "file": "design/kontak-desktop.html", "screen_id": "ea6cb5c08c23470c88bff1965e01e432", "device": "DESKTOP", "title": "Kontak & Jam Operasional - Portal Pusat Kesehatan Kampus", "canvas_xy": [18564, 0] },
+    { "file": "design/login-admin.html", "screen_id": "06c03588b71f4f31851f4a75504ed2fa", "device": "DESKTOP", "title": "Login Dashboard Admin - Portal Pusat Kesehatan Kampus", "canvas_xy": [21220, 0] },
+    { "file": "design/dashboard-admin-revisi-2.html", "screen_id": "c9903bdcc535422d98f1f8da8b5f534b", "device": "DESKTOP", "title": "Dashboard Admin - Portal Pusat Kesehatan Kampus (Revisi 2)", "canvas_xy": [23876, 0] },
+    { "file": "design/detail-artikel-revisi-3-final-desktop.html", "screen_id": "d8280bc698f64c9c9a465d1a6afb1a53", "device": "DESKTOP", "title": "Detail Artikel Kesehatan (Revisi 3 Final - Desktop) - Portal Pusat Kesehatan Kampus", "canvas_xy": [26543, 0] },
+    { "file": "design/detail-artikel-revisi-3-final-mobile.html", "screen_id": "a4c543ebb58644a7826cde0d5a592223", "device": "MOBILE", "title": "Detail Artikel Kesehatan (Revisi 3 Final - Mobile) - Portal Pusat Kesehatan Kampus", "canvas_xy": [29200, 0] }
+  ],
+  "before_revision_screens_on_canvas": [
+    { "revision_no": 1, "screen_id": "4635db885f3e4588a1160487dc259276", "title": "Jadwal & Layanan Kesehatan (Sebelum Revisi 1)", "canvas_xy": [6188, 2236] },
+    { "revision_no": 2, "screen_id": "56efe662a3a54b6cb68170dbdbc34bfd", "title": "Dashboard Admin (Sebelum Revisi 2)", "canvas_xy": [23887, 1870] },
+    { "revision_no": 3, "screen_id": "fce166ef119247849e553f0794722fd3", "title": "Detail Artikel Kesehatan (Sebelum Revisi 3)", "canvas_xy": [13252, 3580] }
+  ],
+  "revisions": [
+    { "no": 1, "from_screen_id": "4635db885f3e4588a1160487dc259276", "to_screen_id": "66d4a4c6dc084fddbbd3e6ce209a295b", "page": "Jadwal & Layanan Kesehatan" },
+    { "no": 2, "from_screen_id": "56efe662a3a54b6cb68170dbdbc34bfd", "to_screen_id": "c9903bdcc535422d98f1f8da8b5f534b", "page": "Dashboard Admin" },
+    { "no": 3, "from_screen_id": "fce166ef119247849e553f0794722fd3", "to_screen_id": "6d594d30f0ab4cb7a43254dea7f5bac2", "page": "Detail Artikel Kesehatan (Revisi 3 Awal)" },
+    { "no": "3-final-desktop", "from_screen_id": "fce166ef119247849e553f0794722fd3", "to_screen_id": "d8280bc698f64c9c9a465d1a6afb1a53", "page": "Detail Artikel Kesehatan (Revisi 3 Final - Desktop)" },
+    { "no": "3-final-mobile", "from_screen_id": "fce166ef119247849e553f0794722fd3", "to_screen_id": "a4c543ebb58644a7826cde0d5a592223", "page": "Detail Artikel Kesehatan (Revisi 3 Final - Mobile)" }
+  ]
+}

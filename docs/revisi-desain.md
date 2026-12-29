@@ -5,9 +5,10 @@
 - **Acuan Prompt**: [`docs/prompt-desain.md`](prompt-desain.md)
 - **Bukti Integrasi MCP**: [`docs/bukti-stitch-mcp.json`](bukti-stitch-mcp.json)
 
-## Daftar Layar Lengkap (12 Ekspor HTML di `design/`)
-- **Desktop (1366 px)**: Beranda, Profil, Jadwal & Layanan Kesehatan *(Revisi 1)*, Artikel & Edukasi Kesehatan, Detail Artikel Kesehatan *(Revisi 3)*, Fasilitas Kesehatan, Kontak & Jam Operasional, Login Dashboard Admin, Dashboard Admin *(Revisi 2)*.
-- **Mobile (360 px)**: Beranda Mobile, Jadwal & Layanan Kesehatan Mobile, Artikel & Edukasi Kesehatan Mobile.
+## Daftar Layar Lengkap (14 Ekspor HTML di `design/` — 18 Node di Kanvas Stitch)
+- **Desktop (1366 px)**: Beranda, Profil, Jadwal & Layanan Kesehatan *(Revisi 1)*, Artikel & Edukasi Kesehatan, Detail Artikel Kesehatan *(Revisi 3 Awal & Revisi 3 Final)*, Fasilitas Kesehatan, Kontak & Jam Operasional, Login Dashboard Admin, Dashboard Admin *(Revisi 2)*.
+- **Mobile (360 px)**: Beranda Mobile, Jadwal & Layanan Kesehatan Mobile, Artikel & Edukasi Kesehatan Mobile, Detail Artikel Kesehatan *(Revisi 3 Final Mobile)*.
+- **Layar Pembanding Sebelum Revisi (dipertahankan di kanvas)**: Jadwal & Layanan Kesehatan *(Sebelum Revisi 1)*, Dashboard Admin *(Sebelum Revisi 2)*, Detail Artikel Kesehatan *(Sebelum Revisi 3)*.
 
 ---
 
@@ -29,12 +30,16 @@
 
 ---
 
-## Revisi 3 — Halaman Detail Artikel Kesehatan (Desktop)
-- **Screen Sebelum**: `fce166ef119247849e553f0794722fd3`
-- **Screen Sesudah**: `6d594d30f0ab4cb7a43254dea7f5bac2` (`design/detail-artikel-revisi-3.html`)
-- **Ringkasan Prompt Revisi**:
-  > *"Tingkatkan kenyamanan baca dan utilitas pada halaman Detail Artikel Kesehatan. (1) Tambahkan pill estimasi waktu baca ('4 menit baca') di baris metadata. (2) Tambahkan bar aksi ringkas 'Bagikan Artikel' (Salin Tautan, WhatsApp). (3) Pertegas border kiri hijau kesehatan (#059669) dan ikon info pada kotak callout konseling. (4) Jaga kenyamanan jarak antar paragraf."*
-- **Hasil Perubahan**: Metadata artikel memuat estimasi waktu baca, tersedia bar aksi bagikan artikel (salin tautan & WhatsApp), dan kotak callout info konseling lebih menonjol namun tetap bersih.
+## Revisi 3 — Halaman Detail Artikel Kesehatan (Desktop & Mobile)
+- **Screen Sebelum Revisi (asli dipertahankan)**: `fce166ef119247849e553f0794722fd3` — label kanvas: **`Detail Artikel Kesehatan (Sebelum Revisi 3)`** di `(13252, 3580)`
+- **Screen Revisi 3 Awal (dipertahankan)**: `6d594d30f0ab4cb7a43254dea7f5bac2` (`design/detail-artikel-revisi-3.html`) — label kanvas: **`Detail Artikel Kesehatan - Portal Pusat Kesehatan Kampus (Revisi 3 Awal)`** di `(13252, 0)`
+- **Screen Revisi 3 Final — Desktop (baru)**: `d8280bc698f64c9c9a465d1a6afb1a53` (`design/detail-artikel-revisi-3-final-desktop.html`) — label kanvas: **`Detail Artikel Kesehatan (Revisi 3 Final - Desktop) - Portal Pusat Kesehatan Kampus`** di `(26543, 0)`
+- **Screen Revisi 3 Final — Mobile 360 px (baru)**: `a4c543ebb58644a7826cde0d5a592223` (`design/detail-artikel-revisi-3-final-mobile.html`) — label kanvas: **`Detail Artikel Kesehatan (Revisi 3 Final - Mobile) - Portal Pusat Kesehatan Kampus`** di `(29200, 0)`
+- **Ringkasan Peningkatan Revisi 3 Awal**:
+  > *"Tingkatkan kenyamanan baca dan utilitas: pill estimasi waktu baca ('4 menit baca'), bar aksi 'Bagikan Artikel' (Salin Tautan, WhatsApp), dan border kiri hijau kesehatan (#059669) + ikon info pada kotak callout konseling."*
+- **Ringkasan Peningkatan Revisi 3 Final (Desktop & Mobile)**:
+  > *"Pembaruan menyeluruh dari layar asli `fce166ef...`: (1) Breadcrumb lengkap; (2) Hierarki judul H1 extrabold besar (40–44px desktop / 26–28px mobile) dengan badge kategori hijau lembut `#ECFDF5` dan lead paragraph pembuka; (3) Kartu penulis (`Dr. Nadia Rahma, M.Psi. — Psikolog Klinis`) dengan badge `Ditinjau Tenaga Medis`, tanggal publikasi, estimasi waktu baca, serta tombol Bagikan/Cetak; (4) Gambar utama 16:9 `rounded-2xl` lengkap dengan caption resmi; (5) Tata letak editorial 2 kolom desktop (kolom baca 65–72 karakter + sidebar sticky Daftar Isi, info layanan konseling, & Bagikan) dan accordion Daftar Isi pada mobile 360px; (6) Subjudul H2 bernomor beraksen garis biru `#0369A1`, ceklis hijau, blockquote `#F0F9FF`, dan callout hijau `#ECFDF5` border kiri `#059669`; (7) Section Artikel Terkait 3 kartu seragam 16:10 latar `#F8FAFC` dan footer `#0C4A6E`."*
+- **Hasil Perubahan**: Seluruh aspek keterbacaan, tipografi, hierarki judul, gambar utama, info penulis, tanggal publikasi, kategori, artikel terkait, serta responsivitas desktop & mobile meningkat jelas sambil tetap mempertahankan versi sebelum revisi dan Revisi 3 Awal di kanvas Google Stitch.
 
 ---
 
